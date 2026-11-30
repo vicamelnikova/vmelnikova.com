@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Nikita Shamgunov taught me about choosing your customer before your product | Victoria Melnikova</title>
+  <meta name="description" content="This is the Dev Propulsion Labs episode I still quote at founders. Nikita Shamgunov was running Neon and sitting as a partner at Khosla Ventures at the same time, having already co-founded MemSQL…">
+  <meta name="keywords" content="Victoria Melnikova, Nikita Shamgunov, Neon, Dev Propulsion Labs, devtools go-to-market, founder-led sales, developer marketing, developer tools, Evil Martians">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://vmelnikova.com/podcast/nikita-shamgunov-neon.html">
+  <link rel="alternate" type="text/markdown" href="/podcast/nikita-shamgunov-neon.md">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What Nikita Shamgunov taught me about choosing your customer before your product">
+  <meta property="og:description" content="This is the Dev Propulsion Labs episode I still quote at founders. Nikita Shamgunov was running Neon and sitting as a partner at Khosla Ventures at the same time, having already co-founded MemSQL…">
+  <meta property="og:url" content="https://vmelnikova.com/podcast/nikita-shamgunov-neon.html">
+  <meta property="og:image" content="https://img.youtube.com/vi/wLRnSH_gxCo/maxresdefault.jpg">
+  <meta property="article:author" content="Victoria Melnikova">
+  <meta property="article:published_time" content="2023-11-09">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@vmelnikova_en">
+  <meta name="twitter:title" content="What Nikita Shamgunov taught me about choosing your customer before your product">
+  <meta name="twitter:description" content="This is the Dev Propulsion Labs episode I still quote at founders. Nikita Shamgunov was running Neon and sitting as a partner at Khosla Ventures at the same time, having already co-founded MemSQL…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Nikita Shamgunov taught me about choosing your customer before your product",
+  "author": {
+    "@type": "Person",
+    "name": "Victoria Melnikova",
+    "url": "https://vmelnikova.com",
+    "jobTitle": "Head of New Business & Marketing",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Evil Martians",
+      "url": "https://evilmartians.com"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/vmelnikova/",
+      "https://x.com/vmelnikova_en"
+    ],
+    "knowsAbout": [
+      "developer tools go-to-market",
+      "devtools GTM strategy",
+      "founder-led sales",
+      "developer marketing",
+      "content marketing",
+      "partnerships",
+      "community building",
+      "open source monetization",
+      "product-led growth",
+      "developer experience",
+      "AI infrastructure"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Victoria Melnikova"
+  },
+  "datePublished": "2023-11-09",
+  "description": "This is the Dev Propulsion Labs episode I still quote at founders. Nikita Shamgunov was running Neon and sitting as a partner at Khosla Ventures at the same time, having already co-founded MemSQL\u2026",
+  "mainEntityOfPage": "https://vmelnikova.com/podcast/nikita-shamgunov-neon.html",
+  "isPartOf": {
+    "@type": "PodcastSeries",
+    "name": "Dev Propulsion Labs",
+    "url": "https://vmelnikova.com/podcast/"
+  }
+}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M5JTQ931LQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-M5JTQ931LQ');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --bg: #111111; --text: #d4d4d8; --text-strong: #fafafa; --text-muted: #a1a1aa; --text-faint: #8b8b94; --text-dim: #7a7a84; --border: #2e2e33; --link-underline: #4a4a52; --toggle-bg: #1e1e22; --toggle-active-bg: #2e2e33; }
+    [data-theme="light"] { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; }
+    @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; } }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; transition: background 0.3s, color 0.3s; }
+    header { max-width: 720px; margin: 0 auto; padding: 32px 24px 0; display: flex; justify-content: space-between; align-items: center; }
+    nav { display: flex; gap: 28px; }
+    nav a { font-size: 14px; color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: var(--text-strong); }
+    .theme-toggle { display: flex; gap: 2px; background: var(--toggle-bg); border-radius: 8px; padding: 3px; }
+    .theme-toggle button { background: none; border: none; padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 500; color: var(--text-faint); transition: all 0.2s; font-family: inherit; }
+    .theme-toggle button:hover { color: var(--text-strong); }
+    .theme-toggle button.active { background: var(--toggle-active-bg); color: var(--text-strong); }
+    .content { max-width: 720px; margin: 0 auto; padding: 72px 24px 120px; }
+    .back-link { font-size: 14px; color: var(--text-faint); text-decoration: none; transition: color 0.2s; display: inline-block; margin-bottom: 32px; }
+    .back-link:hover { color: var(--text-strong); }
+    .article-meta { font-size: 13px; color: var(--text-faint); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+    h1 { font-size: 36px; font-weight: 700; letter-spacing: -0.03em; color: var(--text-strong); margin-bottom: 16px; line-height: 1.15; }
+    .article-intro { font-size: 18px; color: var(--text-muted); line-height: 1.7; margin-bottom: 40px; }
+    .video-embed { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin-bottom: 48px; }
+    .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    .article-body h2 { font-size: 22px; font-weight: 600; color: var(--text-strong); margin-top: 48px; margin-bottom: 16px; letter-spacing: -0.02em; }
+    .article-body p { font-size: 16px; color: var(--text); margin-bottom: 20px; line-height: 1.8; }
+    .article-body a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .article-body a:hover { border-color: var(--text-muted); }
+    .article-body blockquote { border-left: 3px solid var(--border); padding-left: 20px; margin: 28px 0; font-style: italic; color: var(--text-muted); }
+    .article-body blockquote p { color: var(--text-muted); }
+    .listen-links { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--border); }
+    .listen-links p { font-size: 14px; color: var(--text-faint); margin-bottom: 12px; }
+    .listen-links a { font-size: 14px; color: var(--text-muted); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; margin-right: 20px; }
+    .listen-links a:hover { color: var(--text-strong); border-color: var(--text-muted); }
+    .author-bio { margin-top: 48px; padding: 24px; border: 1px solid var(--border); border-radius: 10px; }
+    .author-bio-inner { display: flex; align-items: flex-start; gap: 16px; }
+    .author-bio img { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; object-position: center 15%; flex-shrink: 0; }
+    .author-bio-text { flex: 1; }
+    .author-bio-name { font-size: 15px; font-weight: 600; color: var(--text-strong); margin-bottom: 4px; }
+    .author-bio-name a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .author-bio-name a:hover { border-color: var(--text-muted); }
+    .author-bio-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+    @media (max-width: 480px) { h1 { font-size: 28px; } header { flex-direction: column; align-items: flex-start; gap: 16px; } nav { gap: 16px; flex-wrap: wrap; } .content { padding: 48px 20px 80px; } .article-intro { font-size: 16px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">About</a>
+      <a href="/podcast/" class="active">Dev Propulsion Labs</a>
+      <a href="/talks/">Talks</a>
+      <a href="/writing/">Writing</a>
+    </nav>
+    <div class="theme-toggle" role="radiogroup" aria-label="Theme">
+      <button onclick="setTheme('light')" role="radio" aria-checked="false">Light</button>
+      <button onclick="setTheme('system')" role="radio" aria-checked="true" class="active">System</button>
+      <button onclick="setTheme('dark')" role="radio" aria-checked="false">Dark</button>
+    </div>
+  </header>
+  <div class="content">
+    <a href="/podcast/" class="back-link">&larr; All episodes</a>
+    <p class="article-meta">Dev Propulsion Labs &middot; November 2023</p>
+    <h1>What Nikita Shamgunov taught me about choosing your customer before your product</h1>
+    <p class="article-intro">I'm Victoria Melnikova, and this is the Dev Propulsion Labs episode I still quote at founders. Nikita Shamgunov was running Neon and sitting as a partner at Khosla Ventures at the same time, having already co-founded MemSQL and scaled it to around $40M ARR. The line that stuck with me wasn't about databases at all.</p>
+    <div class="video-embed">
+      <iframe src="https://www.youtube.com/embed/wLRnSH_gxCo" title="Nikita Shamgunov on Dev Propulsion Labs" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="listen-links" style="margin-top: 0; margin-bottom: 0; padding-top: 0; border-top: none;">
+      <p>Listen to the full conversation:</p>
+      <a href="https://youtu.be/wLRnSH_gxCo" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://evilmartians.com/events/dev-propulsion-labs-episode-2-nikita-shamgunov-neon" target="_blank" rel="noopener">Show notes</a>
+    </div>
+
+    <div class="author-bio" style="margin-top: 24px; margin-bottom: 48px;">
+      <div class="author-bio-inner">
+        <img src="/avatar.webp" alt="Victoria Melnikova">
+        <div class="author-bio-text">
+          <p class="author-bio-name"><a href="/">Victoria Melnikova</a></p>
+          <p class="author-bio-desc">Victoria Melnikova is Head of New Business &amp; Marketing at <a href="https://evilmartians.com" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Evil Martians</a>, where she is usually the first person a founder talks to. Since 2021, 31 companies have become clients that way, worth over $2.6M. She hosts Dev Propulsion Labs and works on go-to-market for developer tools and AI. <a href="https://x.com/vmelnikova_en" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Follow on X</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <p>Nikita's path ran through competitive programming in post-Soviet St. Petersburg, where professors moonlighted teaching math and computer science at his high school. He reached the ACM ICPC finals twice and took a bronze medal. He emailed the dean of the ITMO computer science department, a department of maybe 30 or 40 students a year, and got accepted on the spot.</p>
+
+      <h2>The sale you choose becomes the company you build</h2>
+
+      <p>At MemSQL, the first customer came through an introduction from Gary Tan. They closed $50,000 nine months in, worked hard to keep that customer, and lost them a few months later because the technology wasn't ready. By summer there was another sale, this time for a distributed system they hadn't built yet. They raised more capital, sprinted, shipped it, and hired a head of sales. That sequence set the company's path.</p>
+
+      <blockquote><p>"And the kind of sale you're pursuing kind of defines the type of company, the ideal customer profile (ICP), and it becomes part of the architecture of your company, actually."</p></blockquote>
+
+      <p>By late 2023 Neon had already passed SingleStore's customer count, with 200,000 databases signed up and most of them on the free tier. SingleStore's revenue was still far larger. Same founder, opposite strategies, and Nikita was deliberate about the difference the second time around.</p>
+
+      <blockquote><p>"It will define what the technology looks and feels like. It will define the team you're actually building."</p></blockquote>
+
+      <h2>Most of the time you're climbing</h2>
+
+      <p>I asked whether product-market fit feels like a wheel rolling downhill. At SingleStore it never did, because every time they hit a revenue goal they raised the bar. Neon felt easier at the low end of the market, but the deal sizes were smaller and pushing upmarket meant figuring out a new cohort from scratch each time.</p>
+
+      <blockquote><p>"It's so much slower going uphill, and then you zip through downhill, and then you're climbing again. So most of the time, you're climbing."</p></blockquote>
+
+      <p>He tracks it with OKRs and says the method matters less than setting goals and hitting them. In enterprise sales half the deals close in the last few weeks of the quarter and a chunk of those on the final day, so you don't know whether you made the number until midnight. The part founders underweight is accountability across the whole company.</p>
+
+      <blockquote><p>"That's one of the operating principles in a startup—everything is important. If you think something is not important, just don't do it at all."</p></blockquote>
+
+      <h2>He gives Neon's design a six out of ten</h2>
+
+      <p>Neon's brand was one of the reasons I wanted him on the show. The website, the positioning, the way the whole thing looked next to other infrastructure companies. I told him so, and he didn't take it.</p>
+
+      <blockquote><p>"As for the internal design, I'll give us a six out of ten, but I want it to be a nine. So, we'll step up."</p></blockquote>
+
+      <p>The brand work came from Pixel Point, a European agency he was happy to name, and a Head of Design was starting on September 4th. The website copy was aimed deliberately at a deeply technical reader who knows modern cloud architecture, maybe further into the weeds than it needed to go. Underneath it sits the systems work that makes the database behave like a URL: separation of storage and compute, next-generation storage, autoscaling.</p>
+
+      <blockquote><p>"I think the package is good, but it's not at the iPhone level yet."</p></blockquote>
+
+      <p>He also named Supabase as his fiercest competitor and credited them with pushing Neon to be better. Nobody says that on a podcast unless they mean it.</p>
+
+      <h2>Cross $20M fast or you can't afford the engineering</h2>
+
+      <p>For a founder who came up through SQL Server and distributed systems, Nikita was the most commercially blunt guest of the season. Neon introduced billing in April 2023 and was ahead of plan by the time we recorded. His threshold is a baseline somewhere north of $20 million in annual run rate, because below that a hardcore technology company is too expensive to operate. Somewhere around $30 to $40 million you get optionality: you can decide how large engineering and sales should be, or constrain the company and run it profitably.</p>
+
+      <p>The team side of that has its own rule. Nikita's framing is that the team you build is the company you build, and the architectural decision to separate storage and compute told him exactly who belonged on the founding team. Stas and Heikki filled that DNA. Two other early founders didn't work out, one asked to leave and one self-selected out when the uncertainty got uncomfortable, and he counts both as good outcomes.</p>
+
+      <h2>The Ballmer bit</h2>
+
+      <p>The warm fuzzy at the end of every episode asks what makes a founder feel great about what they're doing right now. Nikita's answer was developers, and then the team that gets to build something from nothing.</p>
+
+      <blockquote><p>"That vibe from Steve Ballmer in the '90s where he's jumping on stage and yelling 'developers, developers, developers' kind of never gets old."</p></blockquote>
+
+      <p>His call to action was equally unvarnished: go to neon.tech, take it for a spin, and if it sucks, don't use it.</p>
+    </div>
+  </div>
+  <script>
+    function setTheme(theme) {
+      var root = document.documentElement;
+      if (theme === 'light') root.setAttribute('data-theme', 'light');
+      else if (theme === 'dark') root.setAttribute('data-theme', 'dark');
+      else root.removeAttribute('data-theme');
+      localStorage.setItem('theme', theme);
+      document.querySelectorAll('.theme-toggle button').forEach(function(btn) {
+        var isActive = btn.textContent.toLowerCase() === theme;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-checked', isActive);
+      });
+    }
+    var saved = localStorage.getItem('theme');
+    if (saved) setTheme(saved);
+  </script>
+</body>
+</html>

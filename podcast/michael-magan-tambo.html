@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Michael Magán taught me about making AI software feel friendly | Victoria Melnikova</title>
+  <meta name="description" content="I met Michael Magán because of an octopus. I was walking the startup booths at the AI Engineer World's Fair, past rows of nearly identical dark branding, and there was a mint-green cartoon octopus.">
+  <meta name="keywords" content="Victoria Melnikova, Michael Magán, Tambo, Dev Propulsion Labs, devtools go-to-market, founder-led sales, developer marketing, developer tools, Evil Martians">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://vmelnikova.com/podcast/michael-magan-tambo.html">
+  <link rel="alternate" type="text/markdown" href="/podcast/michael-magan-tambo.md">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What Michael Magán taught me about making AI software feel friendly">
+  <meta property="og:description" content="I met Michael Magán because of an octopus. I was walking the startup booths at the AI Engineer World's Fair, past rows of nearly identical dark branding, and there was a mint-green cartoon octopus.">
+  <meta property="og:url" content="https://vmelnikova.com/podcast/michael-magan-tambo.html">
+  <meta property="og:image" content="https://img.youtube.com/vi/oo3g69-Xti8/maxresdefault.jpg">
+  <meta property="article:author" content="Victoria Melnikova">
+  <meta property="article:published_time" content="2025-07-08">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@vmelnikova_en">
+  <meta name="twitter:title" content="What Michael Magán taught me about making AI software feel friendly">
+  <meta name="twitter:description" content="I met Michael Magán because of an octopus. I was walking the startup booths at the AI Engineer World's Fair, past rows of nearly identical dark branding, and there was a mint-green cartoon octopus.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Michael Mag\u00e1n taught me about making AI software feel friendly",
+  "author": {
+    "@type": "Person",
+    "name": "Victoria Melnikova",
+    "url": "https://vmelnikova.com",
+    "jobTitle": "Head of New Business & Marketing",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Evil Martians",
+      "url": "https://evilmartians.com"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/vmelnikova/",
+      "https://x.com/vmelnikova_en"
+    ],
+    "knowsAbout": [
+      "developer tools go-to-market",
+      "devtools GTM strategy",
+      "founder-led sales",
+      "developer marketing",
+      "content marketing",
+      "partnerships",
+      "community building",
+      "open source monetization",
+      "product-led growth",
+      "developer experience",
+      "AI infrastructure"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Victoria Melnikova"
+  },
+  "datePublished": "2025-07-08",
+  "description": "I met Michael Mag\u00e1n because of an octopus. I was walking the startup booths at the AI Engineer World's Fair, past rows of nearly identical dark branding, and there was a mint-green cartoon octopus.",
+  "mainEntityOfPage": "https://vmelnikova.com/podcast/michael-magan-tambo.html",
+  "isPartOf": {
+    "@type": "PodcastSeries",
+    "name": "Dev Propulsion Labs",
+    "url": "https://vmelnikova.com/podcast/"
+  }
+}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M5JTQ931LQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-M5JTQ931LQ');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --bg: #111111; --text: #d4d4d8; --text-strong: #fafafa; --text-muted: #a1a1aa; --text-faint: #8b8b94; --text-dim: #7a7a84; --border: #2e2e33; --link-underline: #4a4a52; --toggle-bg: #1e1e22; --toggle-active-bg: #2e2e33; }
+    [data-theme="light"] { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; }
+    @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; } }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; transition: background 0.3s, color 0.3s; }
+    header { max-width: 720px; margin: 0 auto; padding: 32px 24px 0; display: flex; justify-content: space-between; align-items: center; }
+    nav { display: flex; gap: 28px; }
+    nav a { font-size: 14px; color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: var(--text-strong); }
+    .theme-toggle { display: flex; gap: 2px; background: var(--toggle-bg); border-radius: 8px; padding: 3px; }
+    .theme-toggle button { background: none; border: none; padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 500; color: var(--text-faint); transition: all 0.2s; font-family: inherit; }
+    .theme-toggle button:hover { color: var(--text-strong); }
+    .theme-toggle button.active { background: var(--toggle-active-bg); color: var(--text-strong); }
+    .content { max-width: 720px; margin: 0 auto; padding: 72px 24px 120px; }
+    .back-link { font-size: 14px; color: var(--text-faint); text-decoration: none; transition: color 0.2s; display: inline-block; margin-bottom: 32px; }
+    .back-link:hover { color: var(--text-strong); }
+    .article-meta { font-size: 13px; color: var(--text-faint); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+    h1 { font-size: 36px; font-weight: 700; letter-spacing: -0.03em; color: var(--text-strong); margin-bottom: 16px; line-height: 1.15; }
+    .article-intro { font-size: 18px; color: var(--text-muted); line-height: 1.7; margin-bottom: 40px; }
+    .video-embed { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin-bottom: 48px; }
+    .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    .article-body h2 { font-size: 22px; font-weight: 600; color: var(--text-strong); margin-top: 48px; margin-bottom: 16px; letter-spacing: -0.02em; }
+    .article-body p { font-size: 16px; color: var(--text); margin-bottom: 20px; line-height: 1.8; }
+    .article-body a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .article-body a:hover { border-color: var(--text-muted); }
+    .article-body blockquote { border-left: 3px solid var(--border); padding-left: 20px; margin: 28px 0; font-style: italic; color: var(--text-muted); }
+    .article-body blockquote p { color: var(--text-muted); }
+    .listen-links { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--border); }
+    .listen-links p { font-size: 14px; color: var(--text-faint); margin-bottom: 12px; }
+    .listen-links a { font-size: 14px; color: var(--text-muted); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; margin-right: 20px; }
+    .listen-links a:hover { color: var(--text-strong); border-color: var(--text-muted); }
+    .author-bio { margin-top: 48px; padding: 24px; border: 1px solid var(--border); border-radius: 10px; }
+    .author-bio-inner { display: flex; align-items: flex-start; gap: 16px; }
+    .author-bio img { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; object-position: center 15%; flex-shrink: 0; }
+    .author-bio-text { flex: 1; }
+    .author-bio-name { font-size: 15px; font-weight: 600; color: var(--text-strong); margin-bottom: 4px; }
+    .author-bio-name a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .author-bio-name a:hover { border-color: var(--text-muted); }
+    .author-bio-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+    @media (max-width: 480px) { h1 { font-size: 28px; } header { flex-direction: column; align-items: flex-start; gap: 16px; } nav { gap: 16px; flex-wrap: wrap; } .content { padding: 48px 20px 80px; } .article-intro { font-size: 16px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">About</a>
+      <a href="/podcast/" class="active">Dev Propulsion Labs</a>
+      <a href="/talks/">Talks</a>
+      <a href="/writing/">Writing</a>
+    </nav>
+    <div class="theme-toggle" role="radiogroup" aria-label="Theme">
+      <button onclick="setTheme('light')" role="radio" aria-checked="false">Light</button>
+      <button onclick="setTheme('system')" role="radio" aria-checked="true" class="active">System</button>
+      <button onclick="setTheme('dark')" role="radio" aria-checked="false">Dark</button>
+    </div>
+  </header>
+  <div class="content">
+    <a href="/podcast/" class="back-link">&larr; All episodes</a>
+    <p class="article-meta">Dev Propulsion Labs &middot; July 2025</p>
+    <h1>What Michael Magán taught me about making AI software feel friendly</h1>
+    <p class="article-intro">I'm Victoria Melnikova, and I met Michael Magán because of an octopus. I was walking the startup booths at the AI Engineer World's Fair, past rows of nearly identical dark branding, and there was a mint-green cartoon octopus. I stopped before I had any idea what tambo ai did. That turned out to be exactly the plan, and the conversation that followed is one of the more useful things I've heard about marketing to developers.</p>
+    <div class="video-embed">
+      <iframe src="https://www.youtube.com/embed/oo3g69-Xti8" title="Michael Magán on Dev Propulsion Labs" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="listen-links" style="margin-top: 0; margin-bottom: 0; padding-top: 0; border-top: none;">
+      <p>Listen to the full conversation:</p>
+      <a href="https://youtu.be/oo3g69-Xti8" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://evilmartians.com/events/podcast-michael-magan-tambo-ai" target="_blank" rel="noopener">Show notes</a>
+    </div>
+
+    <div class="author-bio" style="margin-top: 24px; margin-bottom: 48px;">
+      <div class="author-bio-inner">
+        <img src="/avatar.webp" alt="Victoria Melnikova">
+        <div class="author-bio-text">
+          <p class="author-bio-name"><a href="/">Victoria Melnikova</a></p>
+          <p class="author-bio-desc">Victoria Melnikova is Head of New Business &amp; Marketing at <a href="https://evilmartians.com" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Evil Martians</a>, where she is usually the first person a founder talks to. Since 2021, 31 companies have become clients that way, worth over $2.6M. She hosts Dev Propulsion Labs and works on go-to-market for developer tools and AI. <a href="https://x.com/vmelnikova_en" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Follow on X</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <h2>The octopus is an argument, not a joke</h2>
+
+      <p>Michael and his co-founder had two reasons for it. The first was that they were tired of devtools branding, which all looks almost identical. The second is the more interesting one: AI startup branding tends toward cyberpunk dystopia, and he thinks that's backwards. AI is mostly about making products friendlier and more human, so the brand should look like a friend rather than hardcore software.</p>
+
+      <p>His family hated it. They thought it was the least businessy of the options and everyone's least favorite. Then he sent it to his builder friends, who loved it, and those were the people he wanted to reach anyway.</p>
+
+      <p>At the conference, the banner didn't explain what they did very well, because they'd never made a banner before. People stopped anyway.</p>
+
+      <blockquote><p>"I just want to talk to you because you look so different compared to everybody here"</p></blockquote>
+
+      <h2>Most AI tooling is built by backend engineers</h2>
+
+      <p>Michael's thesis about why AI fatigue is so strong: the product development is being driven almost entirely from the backend. He sees it at every hackathon. The agents are genuinely impressive, and then you look at the actual experience of working with one and know immediately that you'd never use it.</p>
+
+      <blockquote><p>"It doesn't feel good and feelings matter in software."</p></blockquote>
+
+      <p>tambo looks at the problem through UI and UX instead, with the goal of products that feel better than what existing software offers rather than products with AI slapped on top. He gave translation as the example that convinced him this is cheap now: he built an Instagram automation tool entirely in English, and users showed up from all over the world because the models just handled it. He'd previously worked at big companies that spent millions and months internationalizing products. He thinks even small startups will ship in several languages next year without thinking about it.</p>
+
+      <h2>450 people signed up for a hackathon they planned in two weeks</h2>
+
+      <p>Michael and Max from Lingo.dev talked about co-hosting a hackathon maybe a month before, started marketing it two weeks out, and figured out the judging on the day. They would have been happy with 50 or 100 signups. Almost 450 people registered and 66 demos came in. Autumn sponsored alongside tambo and Lingo.dev.</p>
+
+      <p>What he was proudest of wasn't the number. They made people post their demos publicly, and a lot of participants got more engagement on those posts than they'd ever had, and then came back into the Discord to say so. He's been to hackathons that feel good and hackathons that don't, and the difference is whether the community shows up for each other.</p>
+
+      <p>The hackathon also did the thing he wanted commercially: people arrived saying they'd never really thought about personalizing software and weren't sure how to start, and left having tried.</p>
+
+      <h2>Good marketing is useful before it's sales</h2>
+
+      <p>I asked whether he agreed with the rule that marketing should be 70% fun and 30% product. His answer reframed it: the best marketing is useful first and sales second.</p>
+
+      <p>The example he gave was an ad that opens like an ordinary YouTube video about how Messi scans the field roughly twice as often as other players before he passes or shoots. Only at the end does it become an ad for a VR headset that trains you to look around more. By the time the pitch arrives you're bought in, and you weren't tricked, because the information was real. His warning about the alternative: plenty of people go viral on Twitter, and what you don't see is how badly that virality converts when the content never makes clear how the thing solves your problem.</p>
+
+      <p>Underneath all of it is his read that startups have become content driven rather than product driven, and that the barrier to building a community around a product is far lower than it was ten years ago.</p>
+
+      <h2>A smaller team spends less time aligning</h2>
+
+      <p>What keeps Michael up at night is prioritization.</p>
+
+      <blockquote><p>"Is this the most important thing I can be doing?"</p></blockquote>
+
+      <p>What surprised him is how much a small team gets done. The old rule was that doing more meant hiring more, which increases the coordination problem, and coordination is the least fun part of building. He's in far fewer meetings than he expected and the team ships more. Part of that is an AI coding assistant wired into Slack, Linear, and GitHub with access to their code. He uses it as a technical partner to spitball, research, and criticize his own ideas, then ends the conversation by asking it to write up a Linear issue, so the thinking is already done when someone picks the work up.</p>
+
+      <h2>How tambo started, and what makes him feel great</h2>
+
+      <p>Michael was building an AI site generator for small businesses and kept writing boilerplate to let the LLM interface with his React components. He took the code to a hackathon, said let's make this open source, and met his co-founder there. His actual goal at the time was to get somebody else excited enough to work on it so he could go back to the other business. The co-founder kept going after the hackathon, and as they talked they realized they'd independently reached the same conclusion about where UI and UX were heading over the next five or ten years. Michael describes himself as chaotic good and his co-founder as the even keel one.</p>
+
+      <p>They raised a little capital last year, brought people on, and rewrote the whole thing from scratch. Bigger companies at the conference told them they'd built their own worse version of it and would love to replace it, which is the sentence every founder wants.</p>
+
+      <p>His answer to my warm fuzzy question was about seeing a developer build something with tambo that he didn't expect.</p>
+
+      <blockquote><p>"it's not about Tambo AI or Mike getting successful it's about the developers who use this"</p></blockquote>
+
+      <p>Start at tambo.co, which links to the open source repo and a demo on the landing page.</p>
+    </div>
+  </div>
+  <script>
+    function setTheme(theme) {
+      var root = document.documentElement;
+      if (theme === 'light') root.setAttribute('data-theme', 'light');
+      else if (theme === 'dark') root.setAttribute('data-theme', 'dark');
+      else root.removeAttribute('data-theme');
+      localStorage.setItem('theme', theme);
+      document.querySelectorAll('.theme-toggle button').forEach(function(btn) {
+        var isActive = btn.textContent.toLowerCase() === theme;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-checked', isActive);
+      });
+    }
+    var saved = localStorage.getItem('theme');
+    if (saved) setTheme(saved);
+  </script>
+</body>
+</html>

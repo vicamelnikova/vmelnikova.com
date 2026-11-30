@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Monica Sarbu taught me about building the database her own nonprofit needed | Victoria Melnikova</title>
+  <meta name="description" content="This was my first conversation with Monica Sarbu, a little over two years before she came back on the show to talk about rebuilding Xata from scratch.">
+  <meta name="keywords" content="Victoria Melnikova, Monica Sarbu, Xata, Dev Propulsion Labs, devtools go-to-market, founder-led sales, developer marketing, developer tools, Evil Martians">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://vmelnikova.com/podcast/monica-sarbu-xata-2023.html">
+  <link rel="alternate" type="text/markdown" href="/podcast/monica-sarbu-xata-2023.md">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What Monica Sarbu taught me about building the database her own nonprofit needed">
+  <meta property="og:description" content="This was my first conversation with Monica Sarbu, a little over two years before she came back on the show to talk about rebuilding Xata from scratch.">
+  <meta property="og:url" content="https://vmelnikova.com/podcast/monica-sarbu-xata-2023.html">
+  <meta property="og:image" content="https://img.youtube.com/vi/hGlh97nEMgc/maxresdefault.jpg">
+  <meta property="article:author" content="Victoria Melnikova">
+  <meta property="article:published_time" content="2023-11-16">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@vmelnikova_en">
+  <meta name="twitter:title" content="What Monica Sarbu taught me about building the database her own nonprofit needed">
+  <meta name="twitter:description" content="This was my first conversation with Monica Sarbu, a little over two years before she came back on the show to talk about rebuilding Xata from scratch.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Monica Sarbu taught me about building the database her own nonprofit needed",
+  "author": {
+    "@type": "Person",
+    "name": "Victoria Melnikova",
+    "url": "https://vmelnikova.com",
+    "jobTitle": "Head of New Business & Marketing",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Evil Martians",
+      "url": "https://evilmartians.com"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/vmelnikova/",
+      "https://x.com/vmelnikova_en"
+    ],
+    "knowsAbout": [
+      "developer tools go-to-market",
+      "devtools GTM strategy",
+      "founder-led sales",
+      "developer marketing",
+      "content marketing",
+      "partnerships",
+      "community building",
+      "open source monetization",
+      "product-led growth",
+      "developer experience",
+      "AI infrastructure"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Victoria Melnikova"
+  },
+  "datePublished": "2023-11-16",
+  "description": "This was my first conversation with Monica Sarbu, a little over two years before she came back on the show to talk about rebuilding Xata from scratch.",
+  "mainEntityOfPage": "https://vmelnikova.com/podcast/monica-sarbu-xata-2023.html",
+  "isPartOf": {
+    "@type": "PodcastSeries",
+    "name": "Dev Propulsion Labs",
+    "url": "https://vmelnikova.com/podcast/"
+  }
+}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M5JTQ931LQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-M5JTQ931LQ');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --bg: #111111; --text: #d4d4d8; --text-strong: #fafafa; --text-muted: #a1a1aa; --text-faint: #8b8b94; --text-dim: #7a7a84; --border: #2e2e33; --link-underline: #4a4a52; --toggle-bg: #1e1e22; --toggle-active-bg: #2e2e33; }
+    [data-theme="light"] { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; }
+    @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; } }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; transition: background 0.3s, color 0.3s; }
+    header { max-width: 720px; margin: 0 auto; padding: 32px 24px 0; display: flex; justify-content: space-between; align-items: center; }
+    nav { display: flex; gap: 28px; }
+    nav a { font-size: 14px; color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: var(--text-strong); }
+    .theme-toggle { display: flex; gap: 2px; background: var(--toggle-bg); border-radius: 8px; padding: 3px; }
+    .theme-toggle button { background: none; border: none; padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 500; color: var(--text-faint); transition: all 0.2s; font-family: inherit; }
+    .theme-toggle button:hover { color: var(--text-strong); }
+    .theme-toggle button.active { background: var(--toggle-active-bg); color: var(--text-strong); }
+    .content { max-width: 720px; margin: 0 auto; padding: 72px 24px 120px; }
+    .back-link { font-size: 14px; color: var(--text-faint); text-decoration: none; transition: color 0.2s; display: inline-block; margin-bottom: 32px; }
+    .back-link:hover { color: var(--text-strong); }
+    .article-meta { font-size: 13px; color: var(--text-faint); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+    h1 { font-size: 36px; font-weight: 700; letter-spacing: -0.03em; color: var(--text-strong); margin-bottom: 16px; line-height: 1.15; }
+    .article-intro { font-size: 18px; color: var(--text-muted); line-height: 1.7; margin-bottom: 40px; }
+    .video-embed { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin-bottom: 48px; }
+    .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    .article-body h2 { font-size: 22px; font-weight: 600; color: var(--text-strong); margin-top: 48px; margin-bottom: 16px; letter-spacing: -0.02em; }
+    .article-body p { font-size: 16px; color: var(--text); margin-bottom: 20px; line-height: 1.8; }
+    .article-body a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .article-body a:hover { border-color: var(--text-muted); }
+    .article-body blockquote { border-left: 3px solid var(--border); padding-left: 20px; margin: 28px 0; font-style: italic; color: var(--text-muted); }
+    .article-body blockquote p { color: var(--text-muted); }
+    .listen-links { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--border); }
+    .listen-links p { font-size: 14px; color: var(--text-faint); margin-bottom: 12px; }
+    .listen-links a { font-size: 14px; color: var(--text-muted); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; margin-right: 20px; }
+    .listen-links a:hover { color: var(--text-strong); border-color: var(--text-muted); }
+    .author-bio { margin-top: 48px; padding: 24px; border: 1px solid var(--border); border-radius: 10px; }
+    .author-bio-inner { display: flex; align-items: flex-start; gap: 16px; }
+    .author-bio img { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; object-position: center 15%; flex-shrink: 0; }
+    .author-bio-text { flex: 1; }
+    .author-bio-name { font-size: 15px; font-weight: 600; color: var(--text-strong); margin-bottom: 4px; }
+    .author-bio-name a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .author-bio-name a:hover { border-color: var(--text-muted); }
+    .author-bio-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+    @media (max-width: 480px) { h1 { font-size: 28px; } header { flex-direction: column; align-items: flex-start; gap: 16px; } nav { gap: 16px; flex-wrap: wrap; } .content { padding: 48px 20px 80px; } .article-intro { font-size: 16px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">About</a>
+      <a href="/podcast/" class="active">Dev Propulsion Labs</a>
+      <a href="/talks/">Talks</a>
+      <a href="/writing/">Writing</a>
+    </nav>
+    <div class="theme-toggle" role="radiogroup" aria-label="Theme">
+      <button onclick="setTheme('light')" role="radio" aria-checked="false">Light</button>
+      <button onclick="setTheme('system')" role="radio" aria-checked="true" class="active">System</button>
+      <button onclick="setTheme('dark')" role="radio" aria-checked="false">Dark</button>
+    </div>
+  </header>
+  <div class="content">
+    <a href="/podcast/" class="back-link">&larr; All episodes</a>
+    <p class="article-meta">Dev Propulsion Labs &middot; November 2023</p>
+    <h1>What Monica Sarbu taught me about building the database her own nonprofit needed</h1>
+    <p class="article-intro">I'm Victoria Melnikova, and this was my first conversation with Monica Sarbu, a little over two years before she came back on the show to talk about rebuilding Xata from scratch. In 2023 she was a founder with an Elastic acquisition and an IPO behind her, and the thing I didn't expect was that Xata started as a procurement problem at her mentorship nonprofit.</p>
+    <div class="video-embed">
+      <iframe src="https://www.youtube.com/embed/hGlh97nEMgc" title="Monica Sarbu on Dev Propulsion Labs" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="listen-links" style="margin-top: 0; margin-bottom: 0; padding-top: 0; border-top: none;">
+      <p>Listen to the full conversation:</p>
+      <a href="https://youtu.be/hGlh97nEMgc" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://evilmartians.com/events/dev-propulsion-labs-episode-3-monica-sarbu-xata" target="_blank" rel="noopener">Show notes</a>
+    </div>
+
+    <div class="author-bio" style="margin-top: 24px; margin-bottom: 48px;">
+      <div class="author-bio-inner">
+        <img src="/avatar.webp" alt="Victoria Melnikova">
+        <div class="author-bio-text">
+          <p class="author-bio-name"><a href="/">Victoria Melnikova</a></p>
+          <p class="author-bio-desc">Victoria Melnikova is Head of New Business &amp; Marketing at <a href="https://evilmartians.com" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Evil Martians</a>, where she is usually the first person a founder talks to. Since 2021, 31 companies have become clients that way, worth over $2.6M. She hosts Dev Propulsion Labs and works on go-to-market for developer tools and AI. <a href="https://x.com/vmelnikova_en" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Follow on X</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <p>Monica was in Berlin, with a nine-year-old daughter and roughly a decade of monitoring work behind her. We spent the first half of the episode in the years before Xata existed, because that's where most of her decisions were made.</p>
+
+      <h2>Beats won a crowded market by watching network traffic</h2>
+
+      <p>Before Beats, Monica spent five or six years building monitoring tools for telecom. When she started a new company, she wanted to reuse that knowledge for monitoring in general, and she walked straight into one of the most crowded categories in infrastructure. Her own framing of the problem was the founder's version: why start another one when the existing ones are successful?</p>
+
+      <p>The answer was a different vantage point. Every other monitoring company was collecting logs and metrics. Packetbeat started from network traffic, and only later added logs and metrics on top. Observability wasn't a common term yet when she began.</p>
+
+      <p>It wasn't an open source project at first. She made it open source because she wasn't a strong frontend engineer, and building a UI people could actually visualize data in was hard. So she used Kibana and shipped extensions on top of it. By the end there were seven or eight Beats, each one an agent you installed on a server to collect a different kind of operational data, and the customers ranged from tiny companies to organizations sending her volumes of data she hadn't believed were possible.</p>
+
+      <h2>Selling to Elastic was her Series A</h2>
+
+      <p>Berlin in 2015 had almost no investors who believed in open source, and fewer who understood devtools. Monica and her team funded the company out of their own pockets. When acquisition interest started arriving, she treated it as the alternative to the round she couldn't raise.</p>
+
+      <p>Joining Elastic meant she could influence the Elasticsearch and Kibana roadmaps, which were the pieces she needed for an end-to-end monitoring product anyway. She stayed five or six years, kept operating as an independent team inside the company, and was there for the IPO and the celebration at the exchange. She also flagged something about 2015 that most people skip past: Elastic was fully distributed from day one, which let a very small team hire the best engineers anywhere. She hasn't worked from an office since.</p>
+
+      <h2>A mentorship nonprofit is what made her start a database company</h2>
+
+      <p>Monica started speaking about diversity at women-in-tech conferences and quickly realized the audience already knew everything she had to say. So she moved her talks to mainstream technical conferences, where managers came up afterward and told her they hadn't realized any of it.</p>
+
+      <p>During the pandemic she wanted to do more, having heard too many bad stories from other women in tech, and founded tupu.io as a mentorship nonprofit. Her reasoning for mentorship over books is practical: books answer general problems, and the problem you actually have at work is specific. Sometimes one short conversation with someone outside your company changes everything. She was blunt that building a nonprofit is much harder than building a for-profit company, and that she'd have liked more support to do it better.</p>
+
+      <p>Running tupu is what produced Xata. The team needed a relational database to store mentors, mentees, and the relationships between them, with full-text search so a marketing mentee could find marketing mentors. They wanted a spreadsheet-style UI like Airtable for doing the matching manually, they wanted it fully managed because a nonprofit has no resources to spend on a data platform, and they needed it to work with serverless applications. Nothing on the market did all of that.</p>
+
+      <h2>Developers were using Airtable as a serverless database</h2>
+
+      <p>The reason that gap existed is that serverless applications can't hold a connection open to a traditional database, and at the time there were very few serverless databases to pick from. So developers reached for Airtable, a tool never designed to be a database, because the usability was there.</p>
+
+      <p>Xata's answer was to put Airtable's usability on top of a traditional database, and the two features Monica singled out as genuinely new were database branching and file attachments. The branching workflow worked like a Vercel deploy preview for your schema: branch the database, change the schema, optionally copy the data across, and merge into production when it looks right, wired into GitHub and Vercel. File attachments made images and PDFs a native data type rather than something you bolted onto object storage yourself.</p>
+
+      <h2>Build the product instead of buying the attention</h2>
+
+      <p>Monica's view of devtools marketing splits companies into two kinds: the ones that build a technical product and spend heavily on marketing it, and the ones that build a very good product. Xata was the second kind, by choice. Her argument is that a product you have to push people into isn't a long-term success.</p>
+
+      <p>What she did invest in was getting her own engineers in front of users. Everyone on the team was encouraged to speak at conferences, because developers who talk directly to the people using their features find out what to improve far faster than developers who read a ticket.</p>
+
+      <p>The fundraising story underneath this one deserves its own line. Xata was her first time raising, as a solo female founder in a Berlin ecosystem where every investor she knew had b2c experience. One of Elastic's founders told her not to worry about it, and he was right. Her takeaway turned into an action: she became an angel investor specifically because she'd found it hard to get diversity onto her own cap table, and she wants to help other founders get it onto theirs.</p>
+    </div>
+  </div>
+  <script>
+    function setTheme(theme) {
+      var root = document.documentElement;
+      if (theme === 'light') root.setAttribute('data-theme', 'light');
+      else if (theme === 'dark') root.setAttribute('data-theme', 'dark');
+      else root.removeAttribute('data-theme');
+      localStorage.setItem('theme', theme);
+      document.querySelectorAll('.theme-toggle button').forEach(function(btn) {
+        var isActive = btn.textContent.toLowerCase() === theme;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-checked', isActive);
+      });
+    }
+    var saved = localStorage.getItem('theme');
+    if (saved) setTheme(saved);
+  </script>
+</body>
+</html>

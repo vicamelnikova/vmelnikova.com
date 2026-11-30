@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Sam Bhagwat taught me about knowing when to build another framework | Victoria Melnikova</title>
+  <meta name="description" content="I talked to Sam Bhagwat a few months after Mastra came out of YC's Winter 2025 batch. Sam had already built Gatsby, sold it to Netlify, and decided he was done with developer tools.">
+  <meta name="keywords" content="Victoria Melnikova, Sam Bhagwat, Mastra, Dev Propulsion Labs, devtools go-to-market, founder-led sales, developer marketing, developer tools, Evil Martians">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://vmelnikova.com/podcast/sam-bhagwat-mastra.html">
+  <link rel="alternate" type="text/markdown" href="/podcast/sam-bhagwat-mastra.md">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What Sam Bhagwat taught me about knowing when to build another framework">
+  <meta property="og:description" content="I talked to Sam Bhagwat a few months after Mastra came out of YC's Winter 2025 batch. Sam had already built Gatsby, sold it to Netlify, and decided he was done with developer tools.">
+  <meta property="og:url" content="https://vmelnikova.com/podcast/sam-bhagwat-mastra.html">
+  <meta property="og:image" content="https://img.youtube.com/vi/4zvIv8ROAI0/maxresdefault.jpg">
+  <meta property="article:author" content="Victoria Melnikova">
+  <meta property="article:published_time" content="2025-05-19">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@vmelnikova_en">
+  <meta name="twitter:title" content="What Sam Bhagwat taught me about knowing when to build another framework">
+  <meta name="twitter:description" content="I talked to Sam Bhagwat a few months after Mastra came out of YC's Winter 2025 batch. Sam had already built Gatsby, sold it to Netlify, and decided he was done with developer tools.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Sam Bhagwat taught me about knowing when to build another framework",
+  "author": {
+    "@type": "Person",
+    "name": "Victoria Melnikova",
+    "url": "https://vmelnikova.com",
+    "jobTitle": "Head of New Business & Marketing",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Evil Martians",
+      "url": "https://evilmartians.com"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/vmelnikova/",
+      "https://x.com/vmelnikova_en"
+    ],
+    "knowsAbout": [
+      "developer tools go-to-market",
+      "devtools GTM strategy",
+      "founder-led sales",
+      "developer marketing",
+      "content marketing",
+      "partnerships",
+      "community building",
+      "open source monetization",
+      "product-led growth",
+      "developer experience",
+      "AI infrastructure"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Victoria Melnikova"
+  },
+  "datePublished": "2025-05-19",
+  "description": "I talked to Sam Bhagwat a few months after Mastra came out of YC's Winter 2025 batch. Sam had already built Gatsby, sold it to Netlify, and decided he was done with developer tools.",
+  "mainEntityOfPage": "https://vmelnikova.com/podcast/sam-bhagwat-mastra.html",
+  "isPartOf": {
+    "@type": "PodcastSeries",
+    "name": "Dev Propulsion Labs",
+    "url": "https://vmelnikova.com/podcast/"
+  }
+}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M5JTQ931LQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-M5JTQ931LQ');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --bg: #111111; --text: #d4d4d8; --text-strong: #fafafa; --text-muted: #a1a1aa; --text-faint: #8b8b94; --text-dim: #7a7a84; --border: #2e2e33; --link-underline: #4a4a52; --toggle-bg: #1e1e22; --toggle-active-bg: #2e2e33; }
+    [data-theme="light"] { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; }
+    @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; } }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; transition: background 0.3s, color 0.3s; }
+    header { max-width: 720px; margin: 0 auto; padding: 32px 24px 0; display: flex; justify-content: space-between; align-items: center; }
+    nav { display: flex; gap: 28px; }
+    nav a { font-size: 14px; color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: var(--text-strong); }
+    .theme-toggle { display: flex; gap: 2px; background: var(--toggle-bg); border-radius: 8px; padding: 3px; }
+    .theme-toggle button { background: none; border: none; padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 500; color: var(--text-faint); transition: all 0.2s; font-family: inherit; }
+    .theme-toggle button:hover { color: var(--text-strong); }
+    .theme-toggle button.active { background: var(--toggle-active-bg); color: var(--text-strong); }
+    .content { max-width: 720px; margin: 0 auto; padding: 72px 24px 120px; }
+    .back-link { font-size: 14px; color: var(--text-faint); text-decoration: none; transition: color 0.2s; display: inline-block; margin-bottom: 32px; }
+    .back-link:hover { color: var(--text-strong); }
+    .article-meta { font-size: 13px; color: var(--text-faint); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+    h1 { font-size: 36px; font-weight: 700; letter-spacing: -0.03em; color: var(--text-strong); margin-bottom: 16px; line-height: 1.15; }
+    .article-intro { font-size: 18px; color: var(--text-muted); line-height: 1.7; margin-bottom: 40px; }
+    .video-embed { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin-bottom: 48px; }
+    .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    .article-body h2 { font-size: 22px; font-weight: 600; color: var(--text-strong); margin-top: 48px; margin-bottom: 16px; letter-spacing: -0.02em; }
+    .article-body p { font-size: 16px; color: var(--text); margin-bottom: 20px; line-height: 1.8; }
+    .article-body a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .article-body a:hover { border-color: var(--text-muted); }
+    .article-body blockquote { border-left: 3px solid var(--border); padding-left: 20px; margin: 28px 0; font-style: italic; color: var(--text-muted); }
+    .article-body blockquote p { color: var(--text-muted); }
+    .listen-links { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--border); }
+    .listen-links p { font-size: 14px; color: var(--text-faint); margin-bottom: 12px; }
+    .listen-links a { font-size: 14px; color: var(--text-muted); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; margin-right: 20px; }
+    .listen-links a:hover { color: var(--text-strong); border-color: var(--text-muted); }
+    .author-bio { margin-top: 48px; padding: 24px; border: 1px solid var(--border); border-radius: 10px; }
+    .author-bio-inner { display: flex; align-items: flex-start; gap: 16px; }
+    .author-bio img { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; object-position: center 15%; flex-shrink: 0; }
+    .author-bio-text { flex: 1; }
+    .author-bio-name { font-size: 15px; font-weight: 600; color: var(--text-strong); margin-bottom: 4px; }
+    .author-bio-name a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .author-bio-name a:hover { border-color: var(--text-muted); }
+    .author-bio-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+    @media (max-width: 480px) { h1 { font-size: 28px; } header { flex-direction: column; align-items: flex-start; gap: 16px; } nav { gap: 16px; flex-wrap: wrap; } .content { padding: 48px 20px 80px; } .article-intro { font-size: 16px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">About</a>
+      <a href="/podcast/" class="active">Dev Propulsion Labs</a>
+      <a href="/talks/">Talks</a>
+      <a href="/writing/">Writing</a>
+    </nav>
+    <div class="theme-toggle" role="radiogroup" aria-label="Theme">
+      <button onclick="setTheme('light')" role="radio" aria-checked="false">Light</button>
+      <button onclick="setTheme('system')" role="radio" aria-checked="true" class="active">System</button>
+      <button onclick="setTheme('dark')" role="radio" aria-checked="false">Dark</button>
+    </div>
+  </header>
+  <div class="content">
+    <a href="/podcast/" class="back-link">&larr; All episodes</a>
+    <p class="article-meta">Dev Propulsion Labs &middot; May 2025</p>
+    <h1>What Sam Bhagwat taught me about knowing when to build another framework</h1>
+    <p class="article-intro">I'm Victoria Melnikova, and I talked to Sam Bhagwat a few months after Mastra came out of YC's Winter 2025 batch. Sam had already built Gatsby, sold it to Netlify, and decided he was done with developer tools. Then he built another one. The part of this conversation I keep repeating to founders is how he describes the moment you stop hedging and commit.</p>
+    <div class="video-embed">
+      <iframe src="https://www.youtube.com/embed/4zvIv8ROAI0" title="Sam Bhagwat on Dev Propulsion Labs" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="listen-links" style="margin-top: 0; margin-bottom: 0; padding-top: 0; border-top: none;">
+      <p>Listen to the full conversation:</p>
+      <a href="https://youtu.be/4zvIv8ROAI0" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://evilmartians.com/events/podcast-sam-bhagwat-mastra-gatsby" target="_blank" rel="noopener">Show notes</a>
+    </div>
+
+    <div class="author-bio" style="margin-top: 24px; margin-bottom: 48px;">
+      <div class="author-bio-inner">
+        <img src="/avatar.webp" alt="Victoria Melnikova">
+        <div class="author-bio-text">
+          <p class="author-bio-name"><a href="/">Victoria Melnikova</a></p>
+          <p class="author-bio-desc">Victoria Melnikova is Head of New Business &amp; Marketing at <a href="https://evilmartians.com" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Evil Martians</a>, where she is usually the first person a founder talks to. Since 2021, 31 companies have become clients that way, worth over $2.6M. She hosts Dev Propulsion Labs and works on go-to-market for developer tools and AI. <a href="https://x.com/vmelnikova_en" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Follow on X</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <p>Mastra is a TypeScript framework for building AI agents. Sam also wrote a short book, *Principles of Building AI Agents*, which is the kind of thing you do when you've decided the category needs explaining before it needs selling.</p>
+
+      <h2>2025 feels like 2016 did</h2>
+
+      <p>Sam's read on this moment comes straight from the Gatsby years. People picked up Gatsby to find out what React was, not because they had a blog to ship.</p>
+
+      <blockquote><p>"people were building Gatsby sites as a way to learn React"</p></blockquote>
+
+      <p>He pointed out how contested React was in 2016 and 2017: the encapsulation of HTML, CSS, and JavaScript into a single JSX component, the virtual DOM, all of it argued over. Developers wanted to try it on something low stakes, so they built portfolio sites. His argument is that AI agents are in the same place now, except the curiosity isn't confined to frontend people. It's across the whole ecosystem.</p>
+
+      <h2>They didn't set out to build a framework</h2>
+
+      <p>Sam and his co-founders Shane and Abhi left Netlify at different points and started building an AI-powered CRM. Then they got to the AI parts and found themselves writing agents, workflows, and RAG from scratch. They'd assumed someone had already solved this in JavaScript. The AI SDK was good. Most of the rest wasn't.</p>
+
+      <blockquote><p>"there's good, there's better, and then there's like this isn't even really in the same vicinity"</p></blockquote>
+
+      <p>That's his comparison of Gatsby's developer experience, Next's, and what he found in the AI framework space. His inside-out view was that nothing was built for TypeScript people, and the quality bar was nowhere near where he wanted it. So they stopped building the CRM. Sam is blunt that there's no halfway option here: you either stay on the shore and live the life you planned, or you get on the boat.</p>
+
+      <h2>The first launch got an "oh, that's nice"</h2>
+
+      <p>Mastra started in early October. The first version was visual-first rather than code-first, three weeks of work, and they took it to Next.js Conf. The reaction was polite, which Sam read correctly as a miss. Another three-week cycle, another launch, an initial burst of users, and then almost nobody stuck around.</p>
+
+      <p>What fixed it was three months in San Francisco during YC, surrounded by other startups in the batch who were using Mastra and complaining in Slack all day. They invited founders to their apartment to whiteboard what they were trying to build with AI, sometimes in Python, which was fine because the point was understanding the use case. When they relaunched in mid-February, it went viral.</p>
+
+      <p>The second thing he credits is content. Shane lived a few minutes' walk from the apartment Sam and Abhi shared, so he started recording videos on the walk over, talking through RAG or evals, and posting them on LinkedIn. Sam wrote the book. None of it is about Mastra directly.</p>
+
+      <p>Sam's conclusion was that the best way to tell people about Mastra was to talk about AI engineering, because anyone interested in AI engineering then finds the framework on their own.</p>
+
+      <h2>Elastic v2 was a boundary, not a compromise</h2>
+
+      <p>Mastra ships under the Elastic v2 license instead of MIT. Sam's reasoning is about timing: open source projects used to get a year or two of toiling in the dark before anyone paid attention. Mastra grew faster in seven or eight months than Gatsby did in its first couple of years, which means the bright lights arrive before you've figured out what the landscape looks like. One comment on the Hacker News launch post raised it, and a person or two has told him their company has a strong stance on licenses. Otherwise, explaining the reasoning has been enough.</p>
+
+      <p>I think setting a boundary like this is a skill, not a retreat. It's what makes the project survivable.</p>
+
+      <h2>Vibe code, but stay in the conversation</h2>
+
+      <p>Sam vibe codes, mostly examples, like a detective game where the LLM drives the characters' conversations. His rule is about attention. He compares it to a conversation where you're either really in tune with the other person or quietly tuning out while they drone on.</p>
+
+      <blockquote><p>"vibe code but like vibe code in like high attuness"</p></blockquote>
+
+      <p>If you go browse Reddit while the model works, it goes off the rails and you don't notice. You'll still be faster. You'll also be less attentive to the whole process.</p>
+
+      <p>The biggest technical rabbit hole he described was the workflows migration to v-next, which kept the syntax, added multi-engine support, and dropped the parts that had caused problems. Workflows are core to the product, so it meant five or six weeks before they could cut a release. They did it anyway.</p>
+
+      <h2>What keeps him going</h2>
+
+      <p>His answer to my warm fuzzy question, the one I ask everyone, was the Discord.</p>
+
+      <blockquote><p>"Showing up and logging on to Discord and seeing all the excitement that the folks in the community have. Everyone's excited about technology again, and we have the tremendous luxury of working on something we care about with folks we enjoy working with."</p></blockquote>
+
+      <p>Part of that luxury is that they recruited people they'd worked with at Gatsby, so the band is back together. And his advice to anyone trying Mastra isn't to ship something important. Build the book recommender, or the storybook generator Shane made for his three-year-old daughter.</p>
+
+      <blockquote><p>"tap into that inner child in yourself"</p></blockquote>
+    </div>
+  </div>
+  <script>
+    function setTheme(theme) {
+      var root = document.documentElement;
+      if (theme === 'light') root.setAttribute('data-theme', 'light');
+      else if (theme === 'dark') root.setAttribute('data-theme', 'dark');
+      else root.removeAttribute('data-theme');
+      localStorage.setItem('theme', theme);
+      document.querySelectorAll('.theme-toggle button').forEach(function(btn) {
+        var isActive = btn.textContent.toLowerCase() === theme;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-checked', isActive);
+      });
+    }
+    var saved = localStorage.getItem('theme');
+    if (saved) setTheme(saved);
+  </script>
+</body>
+</html>

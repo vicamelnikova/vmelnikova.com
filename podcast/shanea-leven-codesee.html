@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Shanea Leven taught me about the cost of code nobody understands | Victoria Melnikova</title>
+  <meta name="description" content="I went into this episode expecting a product conversation and got a post-mortem instead.">
+  <meta name="keywords" content="Victoria Melnikova, Shanea Leven, CodeSee, Dev Propulsion Labs, devtools go-to-market, founder-led sales, developer marketing, developer tools, Evil Martians">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://vmelnikova.com/podcast/shanea-leven-codesee.html">
+  <link rel="alternate" type="text/markdown" href="/podcast/shanea-leven-codesee.md">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What Shanea Leven taught me about the cost of code nobody understands">
+  <meta property="og:description" content="I went into this episode expecting a product conversation and got a post-mortem instead.">
+  <meta property="og:url" content="https://vmelnikova.com/podcast/shanea-leven-codesee.html">
+  <meta property="og:image" content="https://img.youtube.com/vi/huBNVL-gkdI/maxresdefault.jpg">
+  <meta property="article:author" content="Victoria Melnikova">
+  <meta property="article:published_time" content="2023-12-07">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@vmelnikova_en">
+  <meta name="twitter:title" content="What Shanea Leven taught me about the cost of code nobody understands">
+  <meta name="twitter:description" content="I went into this episode expecting a product conversation and got a post-mortem instead.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Shanea Leven taught me about the cost of code nobody understands",
+  "author": {
+    "@type": "Person",
+    "name": "Victoria Melnikova",
+    "url": "https://vmelnikova.com",
+    "jobTitle": "Head of New Business & Marketing",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Evil Martians",
+      "url": "https://evilmartians.com"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/vmelnikova/",
+      "https://x.com/vmelnikova_en"
+    ],
+    "knowsAbout": [
+      "developer tools go-to-market",
+      "devtools GTM strategy",
+      "founder-led sales",
+      "developer marketing",
+      "content marketing",
+      "partnerships",
+      "community building",
+      "open source monetization",
+      "product-led growth",
+      "developer experience",
+      "AI infrastructure"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Victoria Melnikova"
+  },
+  "datePublished": "2023-12-07",
+  "description": "I went into this episode expecting a product conversation and got a post-mortem instead.",
+  "mainEntityOfPage": "https://vmelnikova.com/podcast/shanea-leven-codesee.html",
+  "isPartOf": {
+    "@type": "PodcastSeries",
+    "name": "Dev Propulsion Labs",
+    "url": "https://vmelnikova.com/podcast/"
+  }
+}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M5JTQ931LQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-M5JTQ931LQ');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --bg: #111111; --text: #d4d4d8; --text-strong: #fafafa; --text-muted: #a1a1aa; --text-faint: #8b8b94; --text-dim: #7a7a84; --border: #2e2e33; --link-underline: #4a4a52; --toggle-bg: #1e1e22; --toggle-active-bg: #2e2e33; }
+    [data-theme="light"] { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; }
+    @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; } }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; transition: background 0.3s, color 0.3s; }
+    header { max-width: 720px; margin: 0 auto; padding: 32px 24px 0; display: flex; justify-content: space-between; align-items: center; }
+    nav { display: flex; gap: 28px; }
+    nav a { font-size: 14px; color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: var(--text-strong); }
+    .theme-toggle { display: flex; gap: 2px; background: var(--toggle-bg); border-radius: 8px; padding: 3px; }
+    .theme-toggle button { background: none; border: none; padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 500; color: var(--text-faint); transition: all 0.2s; font-family: inherit; }
+    .theme-toggle button:hover { color: var(--text-strong); }
+    .theme-toggle button.active { background: var(--toggle-active-bg); color: var(--text-strong); }
+    .content { max-width: 720px; margin: 0 auto; padding: 72px 24px 120px; }
+    .back-link { font-size: 14px; color: var(--text-faint); text-decoration: none; transition: color 0.2s; display: inline-block; margin-bottom: 32px; }
+    .back-link:hover { color: var(--text-strong); }
+    .article-meta { font-size: 13px; color: var(--text-faint); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+    h1 { font-size: 36px; font-weight: 700; letter-spacing: -0.03em; color: var(--text-strong); margin-bottom: 16px; line-height: 1.15; }
+    .article-intro { font-size: 18px; color: var(--text-muted); line-height: 1.7; margin-bottom: 40px; }
+    .video-embed { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin-bottom: 48px; }
+    .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    .article-body h2 { font-size: 22px; font-weight: 600; color: var(--text-strong); margin-top: 48px; margin-bottom: 16px; letter-spacing: -0.02em; }
+    .article-body p { font-size: 16px; color: var(--text); margin-bottom: 20px; line-height: 1.8; }
+    .article-body a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .article-body a:hover { border-color: var(--text-muted); }
+    .article-body blockquote { border-left: 3px solid var(--border); padding-left: 20px; margin: 28px 0; font-style: italic; color: var(--text-muted); }
+    .article-body blockquote p { color: var(--text-muted); }
+    .listen-links { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--border); }
+    .listen-links p { font-size: 14px; color: var(--text-faint); margin-bottom: 12px; }
+    .listen-links a { font-size: 14px; color: var(--text-muted); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; margin-right: 20px; }
+    .listen-links a:hover { color: var(--text-strong); border-color: var(--text-muted); }
+    .author-bio { margin-top: 48px; padding: 24px; border: 1px solid var(--border); border-radius: 10px; }
+    .author-bio-inner { display: flex; align-items: flex-start; gap: 16px; }
+    .author-bio img { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; object-position: center 15%; flex-shrink: 0; }
+    .author-bio-text { flex: 1; }
+    .author-bio-name { font-size: 15px; font-weight: 600; color: var(--text-strong); margin-bottom: 4px; }
+    .author-bio-name a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .author-bio-name a:hover { border-color: var(--text-muted); }
+    .author-bio-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+    @media (max-width: 480px) { h1 { font-size: 28px; } header { flex-direction: column; align-items: flex-start; gap: 16px; } nav { gap: 16px; flex-wrap: wrap; } .content { padding: 48px 20px 80px; } .article-intro { font-size: 16px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">About</a>
+      <a href="/podcast/" class="active">Dev Propulsion Labs</a>
+      <a href="/talks/">Talks</a>
+      <a href="/writing/">Writing</a>
+    </nav>
+    <div class="theme-toggle" role="radiogroup" aria-label="Theme">
+      <button onclick="setTheme('light')" role="radio" aria-checked="false">Light</button>
+      <button onclick="setTheme('system')" role="radio" aria-checked="true" class="active">System</button>
+      <button onclick="setTheme('dark')" role="radio" aria-checked="false">Dark</button>
+    </div>
+  </header>
+  <div class="content">
+    <a href="/podcast/" class="back-link">&larr; All episodes</a>
+    <p class="article-meta">Dev Propulsion Labs &middot; December 2023</p>
+    <h1>What Shanea Leven taught me about the cost of code nobody understands</h1>
+    <p class="article-intro">I'm Victoria Melnikova, and I went into this episode expecting a product conversation and got a post-mortem instead. Shanea Leven, CEO and co-founder of CodeSee, opened with the day at Docker that cost her team six months of work, and the reason it happened was not a hard bug. It was that nobody left in the building understood that part of the codebase.</p>
+    <div class="video-embed">
+      <iframe src="https://www.youtube.com/embed/huBNVL-gkdI" title="Shanea Leven on Dev Propulsion Labs" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="listen-links" style="margin-top: 0; margin-bottom: 0; padding-top: 0; border-top: none;">
+      <p>Listen to the full conversation:</p>
+      <a href="https://youtu.be/huBNVL-gkdI" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://evilmartians.com/events/dev-propulsion-labs-episode-6-shanea-leven-codesee" target="_blank" rel="noopener">Show notes</a>
+    </div>
+
+    <div class="author-bio" style="margin-top: 24px; margin-bottom: 48px;">
+      <div class="author-bio-inner">
+        <img src="/avatar.webp" alt="Victoria Melnikova">
+        <div class="author-bio-text">
+          <p class="author-bio-name"><a href="/">Victoria Melnikova</a></p>
+          <p class="author-bio-desc">Victoria Melnikova is Head of New Business &amp; Marketing at <a href="https://evilmartians.com" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Evil Martians</a>, where she is usually the first person a founder talks to. Since 2021, 31 companies have become clients that way, worth over $2.6M. She hosts Dev Propulsion Labs and works on go-to-market for developer tools and AI. <a href="https://x.com/vmelnikova_en" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Follow on X</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <p>CodeSee was eleven people when we recorded, building tooling that helps developers understand large codebases. Shanea's background runs through Docker and Google, and she talks about code comprehension the way people talk about a problem they have personally lost money to.</p>
+
+      <h2>A bug two days before launch cost six months and ten engineers</h2>
+
+      <p>The feature Shanea's team was shipping at Docker had been on customer wishlists for four or five years. Ten engineers worked on it for six months. Two days before launch, a critical bug surfaced in an area of the code that everything else ran through, and Docker had been through employment changes. The people who knew that area were gone. There was no documentation.</p>
+
+      <blockquote><p>"We were too terrified to go and start mucking with things because we could cause like catastrophic downstream effects."</p></blockquote>
+
+      <p>The feature never shipped. Shanea said this wasn't the first or second or third time something like it had happened to her, only the most visceral. Afterward she went looking for how other companies handle it.</p>
+
+      <blockquote><p>"I started looking around for solutions of like how do other people do this. The answer is they don't, they just struggle through it."</p></blockquote>
+
+      <p>I hear a version of this from almost every engineering leader I talk to. Nobody questions why large codebases are hard to understand, because everyone has accepted that all code is like that. Shanea's whole company comes from refusing to accept it.</p>
+
+      <h2>The AI feature was on the roadmap before AI was the story</h2>
+
+      <p>When I asked about the Microsoft and OpenAI partnership, I expected the 2023 answer about adding AI to a product. Shanea pushed back on the framing. Adding AI to CodeSee's existing code analysis had been on the roadmap from the start, and the partnership made it faster and easier rather than possible. They didn't build a side project, they integrated the thing they were already going to build.</p>
+
+      <p>What makes it different from code-completion tools, in her telling, is the combination of visuals and questions. A developer who doesn't yet have the vocabulary to ask a good question can start from the diagram, and the answers then send them back to the diagram. I said it sounded like magic. She corrected me.</p>
+
+      <blockquote><p>"It is not magic, it's just good engineering."</p></blockquote>
+
+      <h2>Humans will have to understand code that AI wrote</h2>
+
+      <p>The line I keep coming back to was Shanea's read on where this goes. Codebases are not getting smaller, and AI is about to write a great deal more of them.</p>
+
+      <blockquote><p>"We haven't fixed the problems yet of humans being able to understand code that other humans have written, but we're going to have to have humans understand code that AI is written."</p></blockquote>
+
+      <p>This was December 2023, before the agentic coding wave. Two years on, every team I work with is living inside exactly that problem: review has become the bottleneck, and the person reviewing often has no author to ask.</p>
+
+      <h2>Partnering beats trying to win every category</h2>
+
+      <p>Shanea was open about changing her mind. Three years earlier her answer to "what sets you apart" would have been that CodeSee would build the best tools and do everything best. By the time we spoke, she thought the opposite. SaaS pushes every company to do one thing well, which leaves developers assembling a pipeline of single-purpose tools and living with the seams.</p>
+
+      <p>So CodeSee went the other way, partnering with Microsoft and OpenAI and shipping into VS Code with plans for the other editors developers actually use. Her bet was that platform companies win, and that CodeSee's job was to do its one thing, visibility into the code, in as many places as possible.</p>
+
+      <h2>Build the relationships before you need them</h2>
+
+      <p>I asked Shanea what she'd tell women, and particularly Black women, trying to break into developer tools, where she is one of very few. Her answer was unglamorous and practical: build relationships with decision makers. Meet principals early in their careers, take them for coffee, follow up after conferences, use LinkedIn if that's what you have. The network you are part of as an early-stage founder is what gets the company off the ground.</p>
+
+      <p>She also named the hardest part of the job, and it wasn't fundraising or hiring. As CEO you have to make high-stakes decisions before you have any data to optimize against, while simultaneously learning every function of the business. Her advice there was to take it one step at a time, which sounds like a platitude until you've watched a founder try to do it.</p>
+
+      <p>Her warm fuzzy was small and specific: showing the tool to developers six, seven, eight times a day, and watching someone's eyes light up when they realize they can use it for something she hadn't thought of.</p>
+    </div>
+  </div>
+  <script>
+    function setTheme(theme) {
+      var root = document.documentElement;
+      if (theme === 'light') root.setAttribute('data-theme', 'light');
+      else if (theme === 'dark') root.setAttribute('data-theme', 'dark');
+      else root.removeAttribute('data-theme');
+      localStorage.setItem('theme', theme);
+      document.querySelectorAll('.theme-toggle button').forEach(function(btn) {
+        var isActive = btn.textContent.toLowerCase() === theme;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-checked', isActive);
+      });
+    }
+    var saved = localStorage.getItem('theme');
+    if (saved) setTheme(saved);
+  </script>
+</body>
+</html>
