@@ -1,12 +1,14 @@
 # Victoria Melnikova
 
-*Head of New Business at Evil Martians*
+*Head of New Business & Marketing at Evil Martians*
 
-Victoria Melnikova brings in new business at [Evil Martians](https://evilmartians.com), the design and engineering firm behind Decagon, bolt.new, Tines and hundreds of early-stage startups. Since 2020 she has signed over 30 new clients totaling $2.6M in contracts.
+When a founder reaches out to [Evil Martians](https://evilmartians.com), Victoria Melnikova is usually the first person they talk to. She figures out what they need, scopes it with the engineers, and writes the proposal. Since 2021, 31 companies have become clients this way, Decagon, Uscreen, Buildkite, Whop and others. These accounts have brought in over $2.6M.
 
-Every year 40 early-stage startups bring her their go-to-market problems: positioning, developer experience, and finding the first paying customers.
+She also runs marketing with two writers. The blog reaches half a million technical readers, and the team makes video and runs socials for an engineering audience.
 
-In San Francisco, she hosts [Dev Propulsion Labs](/podcast/index.md), a podcast about the business of developer tools with 100K+ views and over 40 episodes with founders of Supabase, 37signals, WorkOS, and CodeRabbit. She's spoken at AI Engineer World's Fair in 2025 and 2026 and written for TechCrunch.
+In San Francisco, she hosts [Dev Propulsion Labs](/podcast/index.md), a podcast about the business of developer tools, at 45 episodes and 100K+ views, mostly recorded in person. Founders of Supabase, 37signals, WorkOS, and CodeRabbit have been on the show. She's spoken at AI Engineer World's Fair in 2025 and 2026 and written for TechCrunch.
+
+She runs [SF Devtools](https://luma.com/SFdevtools), where founders meet in person, and helps put on the [San Francisco Ruby Conference](https://sfruby.com/) that Evil Martians hosts.
 
 Victoria went to boarding school for girls in Russia, then studied Economics and Portuguese at Smith College. She's lived in England, Brazil, Portugal, and the US. She's a mom, a wife, a women-in-tech advocate, and a self-described Russian Ipanema girl.
 

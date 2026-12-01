@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Miško Hevery taught me about earning the right to scale | Victoria Melnikova</title>
+  <meta name="description" content="I expected this episode to be about frameworks. Miško Hevery created AngularJS at Google, spent 16 years there, and is now CTO at Builder.io working on Qwik.">
+  <meta name="keywords" content="Victoria Melnikova, Miško Hevery, Builder.io, Dev Propulsion Labs, devtools go-to-market, founder-led sales, developer marketing, developer tools, Evil Martians">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://vmelnikova.com/podcast/misko-hevery-builder-io.html">
+  <link rel="alternate" type="text/markdown" href="/podcast/misko-hevery-builder-io.md">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What Miško Hevery taught me about earning the right to scale">
+  <meta property="og:description" content="I expected this episode to be about frameworks. Miško Hevery created AngularJS at Google, spent 16 years there, and is now CTO at Builder.io working on Qwik.">
+  <meta property="og:url" content="https://vmelnikova.com/podcast/misko-hevery-builder-io.html">
+  <meta property="og:image" content="https://img.youtube.com/vi/FsgRU1rcnRI/maxresdefault.jpg">
+  <meta property="article:author" content="Victoria Melnikova">
+  <meta property="article:published_time" content="2023-12-14">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@vmelnikova_en">
+  <meta name="twitter:title" content="What Miško Hevery taught me about earning the right to scale">
+  <meta name="twitter:description" content="I expected this episode to be about frameworks. Miško Hevery created AngularJS at Google, spent 16 years there, and is now CTO at Builder.io working on Qwik.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Mi\u0161ko Hevery taught me about earning the right to scale",
+  "author": {
+    "@type": "Person",
+    "name": "Victoria Melnikova",
+    "url": "https://vmelnikova.com",
+    "jobTitle": "Head of New Business & Marketing",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Evil Martians",
+      "url": "https://evilmartians.com"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/vmelnikova/",
+      "https://x.com/vmelnikova_en"
+    ],
+    "knowsAbout": [
+      "developer tools go-to-market",
+      "devtools GTM strategy",
+      "founder-led sales",
+      "developer marketing",
+      "content marketing",
+      "partnerships",
+      "community building",
+      "open source monetization",
+      "product-led growth",
+      "developer experience",
+      "AI infrastructure"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Victoria Melnikova"
+  },
+  "datePublished": "2023-12-14",
+  "description": "I expected this episode to be about frameworks. Mi\u0161ko Hevery created AngularJS at Google, spent 16 years there, and is now CTO at Builder.io working on Qwik.",
+  "mainEntityOfPage": "https://vmelnikova.com/podcast/misko-hevery-builder-io.html",
+  "isPartOf": {
+    "@type": "PodcastSeries",
+    "name": "Dev Propulsion Labs",
+    "url": "https://vmelnikova.com/podcast/"
+  }
+}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M5JTQ931LQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-M5JTQ931LQ');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --bg: #111111; --text: #d4d4d8; --text-strong: #fafafa; --text-muted: #a1a1aa; --text-faint: #8b8b94; --text-dim: #7a7a84; --border: #2e2e33; --link-underline: #4a4a52; --toggle-bg: #1e1e22; --toggle-active-bg: #2e2e33; }
+    [data-theme="light"] { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; }
+    @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; } }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; transition: background 0.3s, color 0.3s; }
+    header { max-width: 720px; margin: 0 auto; padding: 32px 24px 0; display: flex; justify-content: space-between; align-items: center; }
+    nav { display: flex; gap: 28px; }
+    nav a { font-size: 14px; color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: var(--text-strong); }
+    .theme-toggle { display: flex; gap: 2px; background: var(--toggle-bg); border-radius: 8px; padding: 3px; }
+    .theme-toggle button { background: none; border: none; padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 500; color: var(--text-faint); transition: all 0.2s; font-family: inherit; }
+    .theme-toggle button:hover { color: var(--text-strong); }
+    .theme-toggle button.active { background: var(--toggle-active-bg); color: var(--text-strong); }
+    .content { max-width: 720px; margin: 0 auto; padding: 72px 24px 120px; }
+    .back-link { font-size: 14px; color: var(--text-faint); text-decoration: none; transition: color 0.2s; display: inline-block; margin-bottom: 32px; }
+    .back-link:hover { color: var(--text-strong); }
+    .article-meta { font-size: 13px; color: var(--text-faint); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+    h1 { font-size: 36px; font-weight: 700; letter-spacing: -0.03em; color: var(--text-strong); margin-bottom: 16px; line-height: 1.15; }
+    .article-intro { font-size: 18px; color: var(--text-muted); line-height: 1.7; margin-bottom: 40px; }
+    .video-embed { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin-bottom: 48px; }
+    .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    .article-body h2 { font-size: 22px; font-weight: 600; color: var(--text-strong); margin-top: 48px; margin-bottom: 16px; letter-spacing: -0.02em; }
+    .article-body p { font-size: 16px; color: var(--text); margin-bottom: 20px; line-height: 1.8; }
+    .article-body a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .article-body a:hover { border-color: var(--text-muted); }
+    .article-body blockquote { border-left: 3px solid var(--border); padding-left: 20px; margin: 28px 0; font-style: italic; color: var(--text-muted); }
+    .article-body blockquote p { color: var(--text-muted); }
+    .listen-links { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--border); }
+    .listen-links p { font-size: 14px; color: var(--text-faint); margin-bottom: 12px; }
+    .listen-links a { font-size: 14px; color: var(--text-muted); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; margin-right: 20px; }
+    .listen-links a:hover { color: var(--text-strong); border-color: var(--text-muted); }
+    .author-bio { margin-top: 48px; padding: 24px; border: 1px solid var(--border); border-radius: 10px; }
+    .author-bio-inner { display: flex; align-items: flex-start; gap: 16px; }
+    .author-bio img { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; object-position: center 15%; flex-shrink: 0; }
+    .author-bio-text { flex: 1; }
+    .author-bio-name { font-size: 15px; font-weight: 600; color: var(--text-strong); margin-bottom: 4px; }
+    .author-bio-name a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .author-bio-name a:hover { border-color: var(--text-muted); }
+    .author-bio-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+    @media (max-width: 480px) { h1 { font-size: 28px; } header { flex-direction: column; align-items: flex-start; gap: 16px; } nav { gap: 16px; flex-wrap: wrap; } .content { padding: 48px 20px 80px; } .article-intro { font-size: 16px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">About</a>
+      <a href="/podcast/" class="active">Dev Propulsion Labs</a>
+      <a href="/talks/">Talks</a>
+      <a href="/writing/">Writing</a>
+    </nav>
+    <div class="theme-toggle" role="radiogroup" aria-label="Theme">
+      <button onclick="setTheme('light')" role="radio" aria-checked="false">Light</button>
+      <button onclick="setTheme('system')" role="radio" aria-checked="true" class="active">System</button>
+      <button onclick="setTheme('dark')" role="radio" aria-checked="false">Dark</button>
+    </div>
+  </header>
+  <div class="content">
+    <a href="/podcast/" class="back-link">&larr; All episodes</a>
+    <p class="article-meta">Dev Propulsion Labs &middot; December 2023</p>
+    <h1>What Miško Hevery taught me about earning the right to scale</h1>
+    <p class="article-intro">I'm Victoria Melnikova, and I expected this episode to be about frameworks. Miško Hevery created AngularJS at Google, spent 16 years there, and is now CTO at Builder.io working on Qwik. The thing I wrote down afterward had nothing to do with rendering. It was a line about not designing for scale until you've earned the right to.</p>
+    <div class="video-embed">
+      <iframe src="https://www.youtube.com/embed/FsgRU1rcnRI" title="Miško Hevery on Dev Propulsion Labs" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="listen-links" style="margin-top: 0; margin-bottom: 0; padding-top: 0; border-top: none;">
+      <p>Listen to the full conversation:</p>
+      <a href="https://youtu.be/FsgRU1rcnRI" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://evilmartians.com/events/dev-propulsion-labs-episode-7-mishko-hevery-builderio-angular-qwik" target="_blank" rel="noopener">Show notes</a>
+    </div>
+
+    <div class="author-bio" style="margin-top: 24px; margin-bottom: 48px;">
+      <div class="author-bio-inner">
+        <img src="/avatar.webp" alt="Victoria Melnikova">
+        <div class="author-bio-text">
+          <p class="author-bio-name"><a href="/">Victoria Melnikova</a></p>
+          <p class="author-bio-desc">Victoria Melnikova is Head of New Business &amp; Marketing at <a href="https://evilmartians.com" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Evil Martians</a>, where she is usually the first person a founder talks to. Since 2021, 31 companies have become clients that way, worth over $2.6M. She hosts Dev Propulsion Labs and works on go-to-market for developer tools and AI. <a href="https://x.com/vmelnikova_en" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Follow on X</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <p>Miško started Angular about a year before his oldest child was born, as a side project in his free time while working at Google. It was open source from day one, and Google took it over later rather than the other way around. He called that a happy accident.</p>
+
+      <h2>Angular was built for designers and taken over by developers</h2>
+
+      <p>The original goal was narrower than anyone remembers. Miško wanted to know whether you could build UIs without knowing how to code, so that web designers who understood HTML could assemble a basic interface. It turned out that lowering the bar for designers lowers it for developers too, and developers are where it took off.</p>
+
+      <p>He credits timing and completeness. Backbone gave you reactivity but not rendering or application architecture, so you glued small technologies together. Angular did the whole job in one piece, and it arrived early. He was clear that its influence was never the plan.</p>
+
+      <p>The part he wanted people to hear was about the work after the prototype. Building something that proves the idea to yourself is maybe 20% of the problem. The rest is documentation, backwards compatibility, polish, and explaining it, which is also the part almost nobody finds fun.</p>
+
+      <h2>Hydration is why every framework boots at the same speed</h2>
+
+      <p>Builder.io has a tool called Mitosis that generates output for Angular, React, Vue, Svelte and the rest. That gave the team an unusual experiment: the same site, built in every major framework. The performance came out roughly the same each time. The only version that was genuinely fast was the one with no JavaScript attached.</p>
+
+      <p>Miško's explanation is that every framework boots the same way. To start, it needs to know where the components are, where the bindings are, what the state is, and where the listeners are, and every framework gets that information by re-executing the application end to end. The server already knew all of it during SSR and threw it away. Qwik's bet is to persist it instead and resume on the client, so there's nothing to execute on startup.</p>
+
+      <p>His complaint about benchmarks follows from that. Most of them measure adding and removing rows after the JavaScript VM has warmed up, which tells you nothing about the first second of a page. The two numbers he cares about are how long before you can click a button and have the click register, and how long after that before the UI updates. Most frameworks are decent at the second and bad at the first.</p>
+
+      <blockquote><p>"I don't know if Qwik will succeed. I mean, I certainly hope so."</p></blockquote>
+
+      <p>He was more confident about the direction than about his own framework.</p>
+
+      <blockquote><p>"I think this is the last generation of hydration based frameworks that we have."</p></blockquote>
+
+      <h2>Earn the right to scale</h2>
+
+      <p>The line I took away came when I asked how he balances technical ambition against business reality. He deflected, said he isn't good at it, and credited Builder's CEO Steve with pulling him back to earth. Then he gave me the framing.</p>
+
+      <blockquote><p>"Don't design a system from day one to be unbelievably scalable and do everything because you don't actually know if that system is the right system."</p></blockquote>
+
+      <p>Build the simplest thing that works, smoke and mirrors included, and ship it. If nobody wants it, you've learned a pile of things cheaply. If it sticks, go back and fix the shortcuts, because now you know they're worth fixing. He says engineers naturally want to design everything perfectly on day one, and the thing we forget is that we have opinions rather than knowledge until a customer touches it.</p>
+
+      <p>I work with 40+ devtools startups a year, and the expensive mistake is almost always the architecture built for a load that never arrived.</p>
+
+      <h2>Open source is free as in speech, not free as in beer</h2>
+
+      <p>Miško is blunt about the economics. He's entirely for free as in speech: take it, copy it, build on it. Free as in beer is a different claim, because the person maintaining it has a family and college tuition.</p>
+
+      <blockquote><p>"I think it's a good way to become poor."</p></blockquote>
+
+      <p>That's his verdict on maintaining open source alone, without a sponsor like Google or Builder behind you. He also named the structural problem: a large company that wants to give back has no obvious recipient, because it depends on thousands of projects rather than one, and most of those have no entity that can accept a check. On top of that sits the culture problem, people arriving in your issue tracker demanding you fix their thing, without a reproduction case, having paid nothing.</p>
+
+      <p>His own answer is the Next.js model, which Builder is copying with Qwik: ship the open source tooling, make it work beautifully with the thing you sell, and don't require anyone to buy it.</p>
+
+      <h2>ChatGPT is system one, and we have nothing for system two</h2>
+
+      <p>Miško's favorite book is *Thinking, Fast and Slow*, which he calls the operating manual for the brain. His read on LLMs is that system one, the fast associative part, is now solved extremely well. System two, the part that makes plans, sets goals and checks whether what system one produced makes any sense, we have no inkling of how to build.</p>
+
+      <p>His test case is a yogurt recipe. Ask for it, and you get it. Ask for half, and you usually get it. Ask for a seventh, and garbage comes out, because nobody on the internet has written a one-seventh yogurt recipe and dividing by seven is system two work.</p>
+
+      <p>His call to action was to go learn different things, travel, pick up languages, and compare for yourself, because we label things true or false when the truth has more nuance than that. His warm fuzzy was simpler: faster websites mean a less frustrating life for everyone.</p>
+    </div>
+  </div>
+  <script>
+    function setTheme(theme) {
+      var root = document.documentElement;
+      if (theme === 'light') root.setAttribute('data-theme', 'light');
+      else if (theme === 'dark') root.setAttribute('data-theme', 'dark');
+      else root.removeAttribute('data-theme');
+      localStorage.setItem('theme', theme);
+      document.querySelectorAll('.theme-toggle button').forEach(function(btn) {
+        var isActive = btn.textContent.toLowerCase() === theme;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-checked', isActive);
+      });
+    }
+    var saved = localStorage.getItem('theme');
+    if (saved) setTheme(saved);
+  </script>
+</body>
+</html>

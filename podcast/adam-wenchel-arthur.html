@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Adam Wenchel taught me about the gap between a demo and production | Victoria Melnikova</title>
+  <meta name="description" content="This episode with Adam Wenchel, founder and CEO of Arthur, is the one I think about whenever somebody shows me an AI demo that works beautifully on stage.">
+  <meta name="keywords" content="Victoria Melnikova, Adam Wenchel, Arthur, Dev Propulsion Labs, devtools go-to-market, founder-led sales, developer marketing, developer tools, Evil Martians">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://vmelnikova.com/podcast/adam-wenchel-arthur.html">
+  <link rel="alternate" type="text/markdown" href="/podcast/adam-wenchel-arthur.md">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What Adam Wenchel taught me about the gap between a demo and production">
+  <meta property="og:description" content="This episode with Adam Wenchel, founder and CEO of Arthur, is the one I think about whenever somebody shows me an AI demo that works beautifully on stage.">
+  <meta property="og:url" content="https://vmelnikova.com/podcast/adam-wenchel-arthur.html">
+  <meta property="og:image" content="https://img.youtube.com/vi/FHzuasOfM5U/maxresdefault.jpg">
+  <meta property="article:author" content="Victoria Melnikova">
+  <meta property="article:published_time" content="2025-06-24">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@vmelnikova_en">
+  <meta name="twitter:title" content="What Adam Wenchel taught me about the gap between a demo and production">
+  <meta name="twitter:description" content="This episode with Adam Wenchel, founder and CEO of Arthur, is the one I think about whenever somebody shows me an AI demo that works beautifully on stage.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Adam Wenchel taught me about the gap between a demo and production",
+  "author": {
+    "@type": "Person",
+    "name": "Victoria Melnikova",
+    "url": "https://vmelnikova.com",
+    "jobTitle": "Head of New Business & Marketing",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Evil Martians",
+      "url": "https://evilmartians.com"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/vmelnikova/",
+      "https://x.com/vmelnikova_en"
+    ],
+    "knowsAbout": [
+      "developer tools go-to-market",
+      "devtools GTM strategy",
+      "founder-led sales",
+      "developer marketing",
+      "content marketing",
+      "partnerships",
+      "community building",
+      "open source monetization",
+      "product-led growth",
+      "developer experience",
+      "AI infrastructure"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Victoria Melnikova"
+  },
+  "datePublished": "2025-06-24",
+  "description": "This episode with Adam Wenchel, founder and CEO of Arthur, is the one I think about whenever somebody shows me an AI demo that works beautifully on stage.",
+  "mainEntityOfPage": "https://vmelnikova.com/podcast/adam-wenchel-arthur.html",
+  "isPartOf": {
+    "@type": "PodcastSeries",
+    "name": "Dev Propulsion Labs",
+    "url": "https://vmelnikova.com/podcast/"
+  }
+}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M5JTQ931LQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-M5JTQ931LQ');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --bg: #111111; --text: #d4d4d8; --text-strong: #fafafa; --text-muted: #a1a1aa; --text-faint: #8b8b94; --text-dim: #7a7a84; --border: #2e2e33; --link-underline: #4a4a52; --toggle-bg: #1e1e22; --toggle-active-bg: #2e2e33; }
+    [data-theme="light"] { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; }
+    @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; } }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; transition: background 0.3s, color 0.3s; }
+    header { max-width: 720px; margin: 0 auto; padding: 32px 24px 0; display: flex; justify-content: space-between; align-items: center; }
+    nav { display: flex; gap: 28px; }
+    nav a { font-size: 14px; color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: var(--text-strong); }
+    .theme-toggle { display: flex; gap: 2px; background: var(--toggle-bg); border-radius: 8px; padding: 3px; }
+    .theme-toggle button { background: none; border: none; padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 500; color: var(--text-faint); transition: all 0.2s; font-family: inherit; }
+    .theme-toggle button:hover { color: var(--text-strong); }
+    .theme-toggle button.active { background: var(--toggle-active-bg); color: var(--text-strong); }
+    .content { max-width: 720px; margin: 0 auto; padding: 72px 24px 120px; }
+    .back-link { font-size: 14px; color: var(--text-faint); text-decoration: none; transition: color 0.2s; display: inline-block; margin-bottom: 32px; }
+    .back-link:hover { color: var(--text-strong); }
+    .article-meta { font-size: 13px; color: var(--text-faint); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+    h1 { font-size: 36px; font-weight: 700; letter-spacing: -0.03em; color: var(--text-strong); margin-bottom: 16px; line-height: 1.15; }
+    .article-intro { font-size: 18px; color: var(--text-muted); line-height: 1.7; margin-bottom: 40px; }
+    .video-embed { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin-bottom: 48px; }
+    .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    .article-body h2 { font-size: 22px; font-weight: 600; color: var(--text-strong); margin-top: 48px; margin-bottom: 16px; letter-spacing: -0.02em; }
+    .article-body p { font-size: 16px; color: var(--text); margin-bottom: 20px; line-height: 1.8; }
+    .article-body a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .article-body a:hover { border-color: var(--text-muted); }
+    .article-body blockquote { border-left: 3px solid var(--border); padding-left: 20px; margin: 28px 0; font-style: italic; color: var(--text-muted); }
+    .article-body blockquote p { color: var(--text-muted); }
+    .listen-links { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--border); }
+    .listen-links p { font-size: 14px; color: var(--text-faint); margin-bottom: 12px; }
+    .listen-links a { font-size: 14px; color: var(--text-muted); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; margin-right: 20px; }
+    .listen-links a:hover { color: var(--text-strong); border-color: var(--text-muted); }
+    .author-bio { margin-top: 48px; padding: 24px; border: 1px solid var(--border); border-radius: 10px; }
+    .author-bio-inner { display: flex; align-items: flex-start; gap: 16px; }
+    .author-bio img { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; object-position: center 15%; flex-shrink: 0; }
+    .author-bio-text { flex: 1; }
+    .author-bio-name { font-size: 15px; font-weight: 600; color: var(--text-strong); margin-bottom: 4px; }
+    .author-bio-name a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .author-bio-name a:hover { border-color: var(--text-muted); }
+    .author-bio-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+    @media (max-width: 480px) { h1 { font-size: 28px; } header { flex-direction: column; align-items: flex-start; gap: 16px; } nav { gap: 16px; flex-wrap: wrap; } .content { padding: 48px 20px 80px; } .article-intro { font-size: 16px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">About</a>
+      <a href="/podcast/" class="active">Dev Propulsion Labs</a>
+      <a href="/talks/">Talks</a>
+      <a href="/writing/">Writing</a>
+    </nav>
+    <div class="theme-toggle" role="radiogroup" aria-label="Theme">
+      <button onclick="setTheme('light')" role="radio" aria-checked="false">Light</button>
+      <button onclick="setTheme('system')" role="radio" aria-checked="true" class="active">System</button>
+      <button onclick="setTheme('dark')" role="radio" aria-checked="false">Dark</button>
+    </div>
+  </header>
+  <div class="content">
+    <a href="/podcast/" class="back-link">&larr; All episodes</a>
+    <p class="article-meta">Dev Propulsion Labs &middot; June 2025</p>
+    <h1>What Adam Wenchel taught me about the gap between a demo and production</h1>
+    <p class="article-intro">I'm Victoria Melnikova, and this episode with Adam Wenchel, founder and CEO of Arthur, is the one I think about whenever somebody shows me an AI demo that works beautifully on stage. Adam has been building AI infrastructure since 2019, long enough to have watched several hype cycles come and go, and he has a very specific name for the thing that kills most of those demos.</p>
+    <div class="video-embed">
+      <iframe src="https://www.youtube.com/embed/FHzuasOfM5U" title="Adam Wenchel on Dev Propulsion Labs" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="listen-links" style="margin-top: 0; margin-bottom: 0; padding-top: 0; border-top: none;">
+      <p>Listen to the full conversation:</p>
+      <a href="https://youtu.be/FHzuasOfM5U" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://evilmartians.com/events/podcast-adam-wenchel-arthur-ai" target="_blank" rel="noopener">Show notes</a>
+    </div>
+
+    <div class="author-bio" style="margin-top: 24px; margin-bottom: 48px;">
+      <div class="author-bio-inner">
+        <img src="/avatar.webp" alt="Victoria Melnikova">
+        <div class="author-bio-text">
+          <p class="author-bio-name"><a href="/">Victoria Melnikova</a></p>
+          <p class="author-bio-desc">Victoria Melnikova is Head of New Business &amp; Marketing at <a href="https://evilmartians.com" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Evil Martians</a>, where she is usually the first person a founder talks to. Since 2021, 31 companies have become clients that way, worth over $2.6M. She hosts Dev Propulsion Labs and works on go-to-market for developer tools and AI. <a href="https://x.com/vmelnikova_en" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Follow on X</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <p>When Arthur started, every model was custom built, custom deployed, on custom infrastructure, and the people doing it were PhDs in math. Now any application team willing to learn prompting and vector storage can get an API key and start. Six years in, Adam's assessment was not what I expected from someone that deep in the cycle.</p>
+
+      <blockquote><p>"I'm more excited today than I've been the entire six years."</p></blockquote>
+
+      <h2>The last mile runs from 90% to 99%</h2>
+
+      <p>The demos that cause all the buzz, the hackathon project or the thing someone shows the CEO, work about 90% of the time. Then the reaction is: make it real, get it ready for production.</p>
+
+      <blockquote><p>"you have to go from like working 90% of the time to working like 99% of the time"</p></blockquote>
+
+      <p>That gap is what Adam calls the last mile problem, and it's where Arthur lives. His point about why it's hard now: the old metrics don't transfer. A binary classifier either says it's a picture of a cat or it doesn't. A regression model predicts an age. Those have decades of well understood data science behind them. Generated text doesn't. There are generic notions of quality, like readability and concision and whether the answer addresses the question, but most of what matters is specific to your domain. For a customer service bot, success means how fast the customer got to an outcome they were happy with. Nobody else can define that for you, so Arthur's work is giving people tools to write those custom evals themselves.</p>
+
+      <h2>Giving away the evals is the strategy</h2>
+
+      <p>Arthur open sources its eval engine. Adam's reasoning is unsentimental: the more people who get AI applications into production, the better it is for Arthur, for the industry, and for the people on the receiving end of those applications.</p>
+
+      <p>He also listed the second-order benefits, which I think founders underrate. Developers take pride in having their code out in public, so it's good for team morale. It helps recruit, because good developers want to work on things they can send to their friends. And it removes the worst part of the funnel: nobody has to call a salesperson or schedule a demo to find out whether the thing works. They clone it and find out.</p>
+
+      <p>Adam was careful about how open source has changed. When he was a developer it was community driven, with contributors arriving from anywhere and nobody trying to profit. Now it's more common that a single company is the benefactor and writes 80 or 90% of the commits. He thinks the virtuous cycle survives that anyway.</p>
+
+      <h2>Two years inside a 50,000-person company bought him enterprise empathy</h2>
+
+      <p>Adam's previous startup was acquired by Capital One in 2015. They were five people. Capital One was 50,000.</p>
+
+      <blockquote><p>"the skills that make you really like a great startup person are like very counterproductive in a large organization"</p></blockquote>
+
+      <p>At a startup you lock yourself in a closet for two days and write the thing. At a large company, getting anything to move means talking to your peers and building consensus, and those conversations take weeks or months instead of minutes. He spent about a year not understanding that, accidentally burned some bridges, spent the second year mending them, and stayed a third.</p>
+
+      <p>What he took away was empathy. Before Capital One, when an enterprise customer said something that seemed irrational, it just seemed irrational. From the inside, the politics and compliance and risk considerations are visible, and the behavior stops being strange. He says that's 100% a competitive advantage in enterprise sales now: every organization has dotted lines and solid lines everywhere and roughly six teams who all claim to be the AI team, and walking in already understanding that is worth a great deal.</p>
+
+      <h2>In ten years you coach the bots</h2>
+
+      <p>Arthur went all in on AI coding tools about six or seven months before we spoke, after a year of occasional use. Adam's prediction for the engineering org that comes out of this is the line that stuck with me.</p>
+
+      <blockquote><p>"you don't need a 50 person football team"</p></blockquote>
+
+      <blockquote><p>"you need like four or five really good coaches"</p></blockquote>
+
+      <p>The coaches still need to understand the full stack down to the hardware, because when something breaks somebody has to figure it out. And he's clear about the trap: the only way you build up that coaching ability is by not being overly reliant on the tools in the first place. That's why senior developers who did all of this by hand are suddenly so valuable.</p>
+
+      <p>He's not certain, though, and I appreciated that he said so. He remembers coming out of his computer science degree and being told by senior developers that he'd never be valuable because he didn't know what the compiler was doing or understand assembly. It turned out not to matter much for his generation. Maybe this is like that. He does think we're at peak computer scientist, with the placement rate for new graduates still decent but not what it historically was.</p>
+
+      <h2>What makes him feel great</h2>
+
+      <p>Community, in two places. The team at Arthur, and the student incubator at the University of Maryland, established by the brothers who founded Truebill, now Rocket Money. The student groups are building with generative and agentic AI, and watching them is fun precisely because they have no twenty years of habits to unlearn.</p>
+
+      <p>If you want to try it: the eval engine is on GitHub and runs locally, and the hosted platform adds dashboards and what they call continuous eval, the same idea as continuous delivery but for whether your model is getting better or worse as you ship.</p>
+    </div>
+  </div>
+  <script>
+    function setTheme(theme) {
+      var root = document.documentElement;
+      if (theme === 'light') root.setAttribute('data-theme', 'light');
+      else if (theme === 'dark') root.setAttribute('data-theme', 'dark');
+      else root.removeAttribute('data-theme');
+      localStorage.setItem('theme', theme);
+      document.querySelectorAll('.theme-toggle button').forEach(function(btn) {
+        var isActive = btn.textContent.toLowerCase() === theme;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-checked', isActive);
+      });
+    }
+    var saved = localStorage.getItem('theme');
+    if (saved) setTheme(saved);
+  </script>
+</body>
+</html>

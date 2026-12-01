@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What we learned about designing tools people live inside all day | Victoria Melnikova</title>
+  <meta name="description" content="This was the third round table of our first season, with five people who design developer tools for a living: Joel Hawksley, staff engineer at GitHub and the closest thing the company has to a UI arch.">
+  <meta name="keywords" content="Victoria Melnikova, Dev Propulsion Labs, devtools go-to-market, founder-led sales, developer marketing, developer tools, Evil Martians">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="canonical" href="https://vmelnikova.com/podcast/s1-developer-tools-product-design.html">
+  <link rel="alternate" type="text/markdown" href="/podcast/s1-developer-tools-product-design.md">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What we learned about designing tools people live inside all day">
+  <meta property="og:description" content="This was the third round table of our first season, with five people who design developer tools for a living: Joel Hawksley, staff engineer at GitHub and the closest thing the company has to a UI arch.">
+  <meta property="og:url" content="https://vmelnikova.com/podcast/s1-developer-tools-product-design.html">
+  <meta property="og:image" content="https://img.youtube.com/vi/PIhJtTboXZ0/maxresdefault.jpg">
+  <meta property="article:author" content="Victoria Melnikova">
+  <meta property="article:published_time" content="2023-05-25">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@vmelnikova_en">
+  <meta name="twitter:title" content="What we learned about designing tools people live inside all day">
+  <meta name="twitter:description" content="This was the third round table of our first season, with five people who design developer tools for a living: Joel Hawksley, staff engineer at GitHub and the closest thing the company has to a UI arch.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What we learned about designing tools people live inside all day",
+  "author": {
+    "@type": "Person",
+    "name": "Victoria Melnikova",
+    "url": "https://vmelnikova.com",
+    "jobTitle": "Head of New Business & Marketing",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Evil Martians",
+      "url": "https://evilmartians.com"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/vmelnikova/",
+      "https://x.com/vmelnikova_en"
+    ],
+    "knowsAbout": [
+      "developer tools go-to-market",
+      "devtools GTM strategy",
+      "founder-led sales",
+      "developer marketing",
+      "content marketing",
+      "partnerships",
+      "community building",
+      "open source monetization",
+      "product-led growth",
+      "developer experience",
+      "AI infrastructure"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Victoria Melnikova"
+  },
+  "datePublished": "2023-05-25",
+  "description": "This was the third round table of our first season, with five people who design developer tools for a living: Joel Hawksley, staff engineer at GitHub and the closest thing the company has to a UI arch.",
+  "mainEntityOfPage": "https://vmelnikova.com/podcast/s1-developer-tools-product-design.html",
+  "isPartOf": {
+    "@type": "PodcastSeries",
+    "name": "Dev Propulsion Labs",
+    "url": "https://vmelnikova.com/podcast/"
+  }
+}
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-M5JTQ931LQ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-M5JTQ931LQ');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --bg: #111111; --text: #d4d4d8; --text-strong: #fafafa; --text-muted: #a1a1aa; --text-faint: #8b8b94; --text-dim: #7a7a84; --border: #2e2e33; --link-underline: #4a4a52; --toggle-bg: #1e1e22; --toggle-active-bg: #2e2e33; }
+    [data-theme="light"] { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; }
+    @media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --bg: #fafaf9; --text: #3d3935; --text-strong: #1c1917; --text-muted: #57534e; --text-faint: #6b6560; --text-dim: #8a8580; --border: #e0dedc; --link-underline: #b5b0ab; --toggle-bg: #eeedeb; --toggle-active-bg: #d6d4d1; } }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; transition: background 0.3s, color 0.3s; }
+    header { max-width: 720px; margin: 0 auto; padding: 32px 24px 0; display: flex; justify-content: space-between; align-items: center; }
+    nav { display: flex; gap: 28px; }
+    nav a { font-size: 14px; color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+    nav a:hover, nav a.active { color: var(--text-strong); }
+    .theme-toggle { display: flex; gap: 2px; background: var(--toggle-bg); border-radius: 8px; padding: 3px; }
+    .theme-toggle button { background: none; border: none; padding: 5px 10px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 500; color: var(--text-faint); transition: all 0.2s; font-family: inherit; }
+    .theme-toggle button:hover { color: var(--text-strong); }
+    .theme-toggle button.active { background: var(--toggle-active-bg); color: var(--text-strong); }
+    .content { max-width: 720px; margin: 0 auto; padding: 72px 24px 120px; }
+    .back-link { font-size: 14px; color: var(--text-faint); text-decoration: none; transition: color 0.2s; display: inline-block; margin-bottom: 32px; }
+    .back-link:hover { color: var(--text-strong); }
+    .article-meta { font-size: 13px; color: var(--text-faint); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.04em; }
+    h1 { font-size: 36px; font-weight: 700; letter-spacing: -0.03em; color: var(--text-strong); margin-bottom: 16px; line-height: 1.15; }
+    .article-intro { font-size: 18px; color: var(--text-muted); line-height: 1.7; margin-bottom: 40px; }
+    .video-embed { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin-bottom: 48px; }
+    .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    .article-body h2 { font-size: 22px; font-weight: 600; color: var(--text-strong); margin-top: 48px; margin-bottom: 16px; letter-spacing: -0.02em; }
+    .article-body p { font-size: 16px; color: var(--text); margin-bottom: 20px; line-height: 1.8; }
+    .article-body a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .article-body a:hover { border-color: var(--text-muted); }
+    .article-body blockquote { border-left: 3px solid var(--border); padding-left: 20px; margin: 28px 0; font-style: italic; color: var(--text-muted); }
+    .article-body blockquote p { color: var(--text-muted); }
+    .listen-links { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--border); }
+    .listen-links p { font-size: 14px; color: var(--text-faint); margin-bottom: 12px; }
+    .listen-links a { font-size: 14px; color: var(--text-muted); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; margin-right: 20px; }
+    .listen-links a:hover { color: var(--text-strong); border-color: var(--text-muted); }
+    .author-bio { margin-top: 48px; padding: 24px; border: 1px solid var(--border); border-radius: 10px; }
+    .author-bio-inner { display: flex; align-items: flex-start; gap: 16px; }
+    .author-bio img { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; object-position: center 15%; flex-shrink: 0; }
+    .author-bio-text { flex: 1; }
+    .author-bio-name { font-size: 15px; font-weight: 600; color: var(--text-strong); margin-bottom: 4px; }
+    .author-bio-name a { color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline); transition: border-color 0.2s; }
+    .author-bio-name a:hover { border-color: var(--text-muted); }
+    .author-bio-desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+    @media (max-width: 480px) { h1 { font-size: 28px; } header { flex-direction: column; align-items: flex-start; gap: 16px; } nav { gap: 16px; flex-wrap: wrap; } .content { padding: 48px 20px 80px; } .article-intro { font-size: 16px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">About</a>
+      <a href="/podcast/" class="active">Dev Propulsion Labs</a>
+      <a href="/talks/">Talks</a>
+      <a href="/writing/">Writing</a>
+    </nav>
+    <div class="theme-toggle" role="radiogroup" aria-label="Theme">
+      <button onclick="setTheme('light')" role="radio" aria-checked="false">Light</button>
+      <button onclick="setTheme('system')" role="radio" aria-checked="true" class="active">System</button>
+      <button onclick="setTheme('dark')" role="radio" aria-checked="false">Dark</button>
+    </div>
+  </header>
+  <div class="content">
+    <a href="/podcast/" class="back-link">&larr; All episodes</a>
+    <p class="article-meta">Dev Propulsion Labs &middot; May 2023</p>
+    <h1>What we learned about designing tools people live inside all day</h1>
+    <p class="article-intro">I'm Victoria Melnikova, and this was the third round table of our first season, with five people who design developer tools for a living: Joel Hawksley, staff engineer at GitHub and the closest thing the company has to a UI architect; Shannon Soper, product designer at Postman and a Gatsby alum; Anton Lovchikov, product designer at Evil Martians; Aayush Iyer, who leads user experience and UI platform at Algolia; and Jessica Ko, co-founder and CEO of Playbook. What I remember most is how fast the conversation stopped being about aesthetics and turned into a conversation about revenue.</p>
+    <div class="video-embed">
+      <iframe src="https://www.youtube.com/embed/PIhJtTboXZ0" title="Dev Propulsion Labs" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="listen-links" style="margin-top: 0; margin-bottom: 0; padding-top: 0; border-top: none;">
+      <p>Listen to the full conversation:</p>
+      <a href="https://youtu.be/PIhJtTboXZ0" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://evilmartians.com/events/dev-propulsion-labs-developer-tools-and-product-design" target="_blank" rel="noopener">Show notes</a>
+    </div>
+
+    <div class="author-bio" style="margin-top: 24px; margin-bottom: 48px;">
+      <div class="author-bio-inner">
+        <img src="/avatar.webp" alt="Victoria Melnikova">
+        <div class="author-bio-text">
+          <p class="author-bio-name"><a href="/">Victoria Melnikova</a></p>
+          <p class="author-bio-desc">Victoria Melnikova is Head of New Business &amp; Marketing at <a href="https://evilmartians.com" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Evil Martians</a>, where she is usually the first person a founder talks to. Since 2021, 31 companies have become clients that way, worth over $2.6M. She hosts Dev Propulsion Labs and works on go-to-market for developer tools and AI. <a href="https://x.com/vmelnikova_en" target="_blank" rel="noopener" style="color: var(--text-strong); text-decoration: none; border-bottom: 1px solid var(--link-underline);">Follow on X</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <h2>Cluttered to one audience is complete to another</h2>
+
+      <p>Shannon opened with the first thing she ever designed at Gatsby, the plugin library. She shared her sketches in a broad product design Slack community and also with Gatsby's open source community. The designers, almost none of whom worked on developer tools, said it was too cluttered. The developers said it was awesome.</p>
+
+      <p>Her conclusion is that developer tools aren't that different from other professional tools, but professionals need data to make decisions. Someone comparing source plugins wants installation instructions, the author, the download count, when it was last updated. Someone ordering an Uber is making a split-second call between cheaper and bigger. One of those interfaces is allowed to have white space.</p>
+
+      <p>Joel's version of this at GitHub has a name: cooking for chefs. They're developers building software for developers, and that philosophy went so deep that GitHub had no product managers, and no managers at all, for its first six or seven years. He was equally clear about the cost, which is showing up now that the company has matured. GitHub was representative of a lot of its customers but never all of them, and it's now too big to see the world the way a small company does and too small to see it the way its largest customers do.</p>
+
+      <p>Anton pushed the definition wider. He splits products into ones made for consuming and ones made for creating, and devtools sit with graphics editors and audio editors and IDEs in the second group. What they share is the absence of a golden path. An e-commerce team optimizes the funnel toward checkout. A professional tool has no equivalent key action, because someone may open it to write code they never run, copy it, and paste it somewhere else.</p>
+
+      <p>Aayush named the failure mode that follows from cooking for chefs. When you understand as a developer what you need from the tool, that understanding can override every signal from developers who don't work like you. His instruction was to compartmentalize what you hear from customers so you're building for each kind of developer rather than for the average one.</p>
+
+      <h2>Beginners are a flow, not a persona</h2>
+
+      <p>Shannon's framing of levels was the most practical thing in the session.</p>
+
+      <blockquote><p>"they shouldn't stay beginners forever"</p></blockquote>
+
+      <p>So the beginner UI is an initial flow that drops people into the place where they'll be intermediate, and good onboarding is a short-lived feature that makes people intermediate faster. Intermediate is where most of the time goes, which means surfacing the most common actions and keeping tooltips and field labels around, because intermediate users still need reminders. Advanced users need to manipulate data in ways you didn't anticipate, so give them CSV exports of logs and expose APIs.</p>
+
+      <p>Anton agreed on the substance and warned against the obvious shortcut. Don't put a wizard at the start asking people to rate their own level. Some underestimate, some overestimate, and you've handed the interface over to a guess. Configure the interface instead, so the 90% who want defaults get them and the rest can pull in what they need.</p>
+
+      <p>Jessica made the business case for leaps. Most designers juggle ten or fifteen tools, the bar rises every month, and switching costs mean a new tool has to be surprisingly good rather than slightly better. At Playbook she treats feedback as roughly 50/50: half from users, half from intuition, because users can only describe one step ahead of where they are.</p>
+
+      <h2>GitHub's feedback machine has five gates</h2>
+
+      <p>Joel walked through the process, which is worth copying in pieces even if you'll never need all of it. Internally they're their own customers, so feedback arrives as pull requests multiple times a day. Beyond that there's a maintainers group of a few hundred representative customers under NDA, who get a new issue in a private repo saying here's what we're building and here's what we want feedback on, and who know not to post screenshots. Then a private beta, run on a feature flagging tool called Flipper. Then a public beta through feature preview, the blue dot at the top of GitHub that asks if you want to opt in, which Joel built with his team and which gets good uptake. Then general availability, when the flags come out.</p>
+
+      <p>Shannon's methods at a much smaller scale were just as concrete. At Gatsby she replied to everyone who mentioned the project on Twitter and asked what was working. Some assumed she was a competitor, so she asked the founders to like her replies to prove she was legitimate. About 95% of the people she messaged talked to her. At Postman she ran it the other way: segment the users who upgraded after the two-week trial, survey them, and end the survey by asking whether they'd answer follow-up questions. The people who say yes almost always show up. On compensation, her view is that you either let people volunteer or you pay them about one and a half times their hourly rate. A small gift card lands worse than nothing. Swag works better than anyone expects.</p>
+
+      <h2>Accessibility is a revenue line</h2>
+
+      <p>This is where the conversation stopped being about design. Joel had just given a RailsConf talk on GitHub's accessibility work, and the turning point he described wasn't a process change.</p>
+
+      <blockquote><p>"The trajectory of GitHub's accessibility you could literally plot it on a graph from the day that we hired him"</p></blockquote>
+
+      <p>They hired an engineer who is blind. Beyond that, hitting certain accessibility targets on a timeline was part of the terms of GitHub's acquisition by Microsoft, and the business pressure is now direct: GitHub loses deals because the product doesn't reach the standards some customers require, and those customers have their own legal exposure if they hand inaccessible software to their employees. Accessibility is one of the top three priorities for the entire company.</p>
+
+      <p>Jessica was honest about the other end of the scale. In survival mode it isn't the top priority, and what moves her team is having a colorblind engineer who is vocal about it, which makes the problem personal rather than abstract. Anton added the designer's version of the tension: contrast and minimum size rules limit how much you can pack into an interface, and a professional tool needs its information layers. Getting both is the hard part.</p>
+    </div>
+  </div>
+  <script>
+    function setTheme(theme) {
+      var root = document.documentElement;
+      if (theme === 'light') root.setAttribute('data-theme', 'light');
+      else if (theme === 'dark') root.setAttribute('data-theme', 'dark');
+      else root.removeAttribute('data-theme');
+      localStorage.setItem('theme', theme);
+      document.querySelectorAll('.theme-toggle button').forEach(function(btn) {
+        var isActive = btn.textContent.toLowerCase() === theme;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-checked', isActive);
+      });
+    }
+    var saved = localStorage.getItem('theme');
+    if (saved) setTheme(saved);
+  </script>
+</body>
+</html>
